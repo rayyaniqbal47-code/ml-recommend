@@ -1,0 +1,601 @@
+user_id,username,skills,experience_years
+1,user_1,"HTML, Kafka, Spring, UI/UX, Kotlin, Blockchain",4
+2,user_2,"Python, Java, NLP, Swift",4
+3,user_3,"Solidity, Figma, Swift, Airflow",7
+4,user_4,"SQL, MongoDB, Angular",6
+5,user_5,"Docker, TensorFlow, Web3, Azure, PyTorch",6
+6,user_6,"Flask, Angular, Vue, Automation Testing, iOS SDK",5
+7,user_7,"Kotlin, Java, CI/CD, TensorFlow, Hadoop, Django",6
+8,user_8,"Hadoop, GCP, Web3, Blockchain, MySQL",4
+9,user_9,"Machine Learning, Figma, NLP, Azure, Cybersecurity",7
+10,user_10,"Kafka, PyTorch, Go, CSS, Docker, Swift, TensorFlow",2
+11,user_11,"Vue, CSS, React",5
+12,user_12,"AWS, PostgreSQL, Java, C++, Flask, Machine Learning",5
+13,user_13,"PostgreSQL, Sketch, Vue, JavaScript, Android SDK, Agile",3
+14,user_14,"MySQL, Airflow, Node.js",7
+15,user_15,"Angular, Sketch, React",4
+16,user_16,"Deep Learning, Agile, React, SQL, HTML, TensorFlow, Sketch",5
+17,user_17,"NLP, MySQL, PyTorch, PostgreSQL, Spring, Kotlin",1
+18,user_18,"SQL, TensorFlow, Angular, CI/CD, Django, Swift",0
+19,user_19,"SQL, Deep Learning, Kafka, Flask, Figma, Vue",5
+20,user_20,"UI/UX, Go, Swift, Spring",3
+21,user_21,"Python, JavaScript, React",0
+22,user_22,"iOS SDK, Node.js, Kubernetes, CSS, C#, PyTorch, Kafka",7
+23,user_23,"UI/UX, JIRA, AWS, Cybersecurity",7
+24,user_24,"Flask, Spark, PostgreSQL, Go, Docker, C#",4
+25,user_25,"Machine Learning, Blockchain, Figma, Kotlin, Spring, Web3",6
+26,user_26,"HTML, SQL, Go, MySQL, Blockchain, Java",0
+27,user_27,"Agile, SQL, Java, Solidity",3
+28,user_28,"Hadoop, JIRA, Web3, iOS SDK, Machine Learning",5
+29,user_29,"Selenium, Kubernetes, Go, Android SDK, Docker, MySQL, NLP",1
+30,user_30,"Selenium, UI/UX, Sketch, Airflow, JIRA, Cybersecurity, Angular",4
+31,user_31,"Flask, FastAPI, Android SDK, Vue",5
+32,user_32,"Angular, Django, Spring, CSS, Kubernetes",3
+33,user_33,"Figma, Selenium, NLP, Flask, Web3",3
+34,user_34,"Hadoop, Blockchain, React, TensorFlow, C++",4
+35,user_35,"CSS, Sketch, Web3, Spark, Python, Airflow",1
+36,user_36,"React, TensorFlow, Azure, Blockchain, SQL, UI/UX",4
+37,user_37,"Kafka, NLP, CSS, Web3, Python",5
+38,user_38,"Angular, C++, NLP",3
+39,user_39,"MySQL, HTML, Agile, C++, CSS, GCP, Solidity",7
+40,user_40,"NLP, MongoDB, Python, Swift, Cybersecurity, FastAPI, C#",5
+41,user_41,"TensorFlow, Figma, Sketch, Python",0
+42,user_42,"HTML, Agile, Automation Testing, Kubernetes, AWS, Vue, Swift",4
+43,user_43,"Java, JavaScript, Azure",1
+44,user_44,"UI/UX, Node.js, Docker, Figma, SQL, Python",2
+45,user_45,"NLP, TensorFlow, Java",7
+46,user_46,"UI/UX, Kotlin, Go, Machine Learning, MySQL",3
+47,user_47,"Vue, Kotlin, Java, C#, NLP",4
+48,user_48,"PyTorch, PostgreSQL, SQL, GCP, Agile, Automation Testing, Azure",3
+49,user_49,"Figma, Flask, Blockchain",6
+50,user_50,"Swift, C#, GCP, Solidity",2
+51,user_51,"Docker, MongoDB, Go",5
+52,user_52,"Android SDK, C++, Web3",1
+53,user_53,"SQL, React, JavaScript, Airflow, Web3",3
+54,user_54,"Solidity, Angular, AWS, HTML, Blockchain, Agile, GCP",5
+55,user_55,"JavaScript, Java, HTML",1
+56,user_56,"Go, Swift, C++, Automation Testing, Spark",0
+57,user_57,"Figma, Android SDK, Python",7
+58,user_58,"Swift, Machine Learning, Spark, Python, Sketch, MongoDB, PyTorch",7
+59,user_59,"iOS SDK, Selenium, AWS",7
+60,user_60,"Spark, Blockchain, CSS",3
+61,user_61,"Azure, CSS, C#, MongoDB, MySQL",0
+62,user_62,"Swift, MongoDB, CI/CD, Hadoop",6
+63,user_63,"Selenium, React, Kafka, Machine Learning, SQL, Spring, C#",1
+64,user_64,"MongoDB, HTML, Sketch",6
+65,user_65,"Swift, Spark, Node.js, Solidity, Agile",2
+66,user_66,"Solidity, Selenium, Kotlin, Vue, AWS, TensorFlow, Cybersecurity",4
+67,user_67,"Sketch, React, C#, JIRA",5
+68,user_68,"Vue, Sketch, Swift, Flask, Docker",1
+69,user_69,"Airflow, Hadoop, Agile, Kubernetes",4
+70,user_70,"Hadoop, Cybersecurity, PostgreSQL, TensorFlow, Solidity, Agile, Java",0
+71,user_71,"Spring, React, UI/UX",6
+72,user_72,"Vue, Figma, C++, Selenium, NLP, React",7
+73,user_73,"Deep Learning, JIRA, JavaScript, Blockchain, MySQL",3
+74,user_74,"iOS SDK, FastAPI, SQL, TensorFlow, Hadoop",1
+75,user_75,"Azure, React, Go, Cybersecurity, iOS SDK, Figma, Flask",7
+76,user_76,"Kubernetes, Agile, Blockchain, C++, Azure, Sketch, Spring",7
+77,user_77,"SQL, MongoDB, Swift, Automation Testing",5
+78,user_78,"C#, AWS, FastAPI, Selenium, NLP, GCP",5
+79,user_79,"UI/UX, GCP, Blockchain, Deep Learning, iOS SDK, Swift",0
+80,user_80,"MongoDB, Automation Testing, Agile, Figma, iOS SDK",7
+81,user_81,"NLP, PyTorch, React",3
+82,user_82,"Go, C++, Automation Testing, GCP",0
+83,user_83,"Spring, Vue, GCP, Android SDK, Hadoop, AWS",2
+84,user_84,"GCP, CI/CD, Kotlin, PyTorch, UI/UX, Python, Django",1
+85,user_85,"Airflow, Automation Testing, MySQL, PyTorch, Blockchain",5
+86,user_86,"Node.js, Spring, Machine Learning",3
+87,user_87,"Agile, iOS SDK, Kubernetes, NLP, TensorFlow, GCP, Solidity",7
+88,user_88,"Agile, CSS, Kubernetes, Docker, MySQL, SQL",2
+89,user_89,"Sketch, Solidity, JavaScript, FastAPI, Spark, Blockchain, Spring",4
+90,user_90,"HTML, Spark, UI/UX, Kubernetes",1
+91,user_91,"MySQL, JIRA, PostgreSQL, Kafka, TensorFlow, Android SDK",0
+92,user_92,"C#, TensorFlow, Angular, UI/UX, iOS SDK",6
+93,user_93,"AWS, Vue, Spark, Go",1
+94,user_94,"Android SDK, Hadoop, JIRA, Sketch, JavaScript, Kubernetes",5
+95,user_95,"Airflow, Blockchain, Machine Learning, Python, NLP, Deep Learning, Hadoop",7
+96,user_96,"Spark, HTML, Kafka, Machine Learning",0
+97,user_97,"Machine Learning, Go, Flask, Django, Selenium, Web3, JavaScript",0
+98,user_98,"NLP, Agile, Azure, HTML, Web3, Selenium, Swift",0
+99,user_99,"Docker, Solidity, Node.js, Azure",5
+100,user_100,"HTML, Java, CI/CD, Blockchain",0
+101,user_101,"Angular, Selenium, Django, UI/UX",3
+102,user_102,"Angular, Web3, MongoDB, C++, Docker, Java, Python",1
+103,user_103,"Go, Airflow, Android SDK",5
+104,user_104,"NLP, TensorFlow, C++, Blockchain",7
+105,user_105,"NLP, JIRA, React, Android SDK",0
+106,user_106,"MySQL, PostgreSQL, MongoDB, Cybersecurity, CI/CD, Figma",6
+107,user_107,"Web3, PostgreSQL, C#, Go",1
+108,user_108,"Cybersecurity, Python, HTML, FastAPI, PostgreSQL",2
+109,user_109,"Solidity, Angular, iOS SDK, Hadoop, FastAPI, GCP",6
+110,user_110,"Hadoop, Spark, CSS, Figma, Solidity, CI/CD, Sketch",0
+111,user_111,"JavaScript, NLP, CSS",7
+112,user_112,"Go, Angular, PostgreSQL, GCP, Web3, Blockchain, Kubernetes",2
+113,user_113,"PostgreSQL, iOS SDK, Figma, Selenium, Automation Testing, Agile",1
+114,user_114,"C++, Flask, JIRA, Hadoop, Angular, Go, Spring",5
+115,user_115,"CSS, Web3, Flask",2
+116,user_116,"FastAPI, Node.js, Go, Airflow, CI/CD, Java",1
+117,user_117,"Deep Learning, JavaScript, Docker",5
+118,user_118,"UI/UX, Django, Figma, MongoDB",1
+119,user_119,"GCP, Agile, React",2
+120,user_120,"JavaScript, iOS SDK, Figma, Azure, Java, Web3",6
+121,user_121,"Solidity, Azure, Flask, PyTorch, FastAPI",7
+122,user_122,"TensorFlow, FastAPI, Sketch, Go, Kubernetes, Deep Learning",3
+123,user_123,"Angular, UI/UX, Cybersecurity, Sketch",3
+124,user_124,"MongoDB, Kubernetes, Java, AWS, Django",3
+125,user_125,"C#, Angular, Sketch, Swift",3
+126,user_126,"Kotlin, SQL, TensorFlow, Machine Learning, Figma",7
+127,user_127,"NLP, FastAPI, Azure, Kubernetes",4
+128,user_128,"Flask, CSS, PyTorch",7
+129,user_129,"Vue, Spring, Selenium",4
+130,user_130,"AWS, Django, Node.js, SQL, Deep Learning, UI/UX",1
+131,user_131,"C++, Solidity, Blockchain, PyTorch, Kubernetes, Kafka, FastAPI",0
+132,user_132,"Angular, Kotlin, UI/UX, React, JavaScript, Agile",7
+133,user_133,"Android SDK, Cybersecurity, Web3, GCP, Python",3
+134,user_134,"Python, NLP, Django, Figma, JIRA, Blockchain",3
+135,user_135,"TensorFlow, AWS, Java, Hadoop, MongoDB",6
+136,user_136,"CI/CD, UI/UX, Kotlin, Sketch, Python",6
+137,user_137,"Deep Learning, Airflow, Automation Testing, C++, Java, React, UI/UX",2
+138,user_138,"HTML, JIRA, Azure, Blockchain, PostgreSQL, CI/CD",1
+139,user_139,"iOS SDK, Machine Learning, AWS, Cybersecurity, TensorFlow",0
+140,user_140,"Docker, Sketch, Cybersecurity, MySQL, React, Figma",5
+141,user_141,"Web3, Airflow, FastAPI, Java, HTML, Sketch",7
+142,user_142,"SQL, Azure, Vue, Docker, Swift, JavaScript",6
+143,user_143,"Airflow, Node.js, Sketch, Angular, CSS, Hadoop, Go",2
+144,user_144,"SQL, Kafka, Java",7
+145,user_145,"UI/UX, Kotlin, HTML, Spark",2
+146,user_146,"Solidity, Kafka, HTML, Sketch",6
+147,user_147,"Deep Learning, Azure, FastAPI, SQL, JavaScript",4
+148,user_148,"Figma, Cybersecurity, PyTorch, Kubernetes, Kafka, Django, Hadoop",6
+149,user_149,"Deep Learning, FastAPI, Sketch",6
+150,user_150,"Web3, PyTorch, HTML, React",3
+151,user_151,"Solidity, Spark, Kafka, Android SDK",1
+152,user_152,"TensorFlow, PostgreSQL, JIRA, Kotlin, Blockchain, NLP",6
+153,user_153,"Selenium, React, Spring, Machine Learning, Vue, C#, Node.js",7
+154,user_154,"Deep Learning, TensorFlow, C#",1
+155,user_155,"MySQL, Blockchain, Machine Learning, Solidity, Kubernetes",6
+156,user_156,"CI/CD, Cybersecurity, Flask, Machine Learning, AWS",1
+157,user_157,"TensorFlow, Swift, Angular, FastAPI",4
+158,user_158,"Spring, Machine Learning, Web3, Go, Node.js, Django, React",3
+159,user_159,"Figma, Automation Testing, HTML, Azure, React, NLP",2
+160,user_160,"Automation Testing, Spring, MySQL",7
+161,user_161,"Figma, Spark, Airflow, React, Python, Spring, PostgreSQL",2
+162,user_162,"Deep Learning, Web3, Swift, Kubernetes, AWS, TensorFlow",2
+163,user_163,"Python, CI/CD, Azure, Spark, iOS SDK, JIRA",7
+164,user_164,"SQL, Android SDK, CI/CD, C#, FastAPI, PyTorch, GCP",5
+165,user_165,"Blockchain, PostgreSQL, PyTorch",0
+166,user_166,"UI/UX, SQL, Web3, C#, JavaScript",5
+167,user_167,"PostgreSQL, Spring, JavaScript, Agile",0
+168,user_168,"React, Go, Spring, Web3, Figma",2
+169,user_169,"HTML, PostgreSQL, Django, Vue, TensorFlow, MongoDB, Sketch",6
+170,user_170,"Swift, UI/UX, Blockchain, React, GCP",0
+171,user_171,"Vue, C++, Airflow, SQL",1
+172,user_172,"Automation Testing, Solidity, AWS, MySQL, Angular, Swift",5
+173,user_173,"Spark, SQL, Go, Deep Learning, Sketch",6
+174,user_174,"React, Spring, Azure",5
+175,user_175,"Blockchain, Kotlin, UI/UX",0
+176,user_176,"Python, Web3, Go, PostgreSQL, Flask",3
+177,user_177,"Vue, Kotlin, PyTorch, Solidity, Flask",5
+178,user_178,"Flask, Figma, Spark, Web3",1
+179,user_179,"FastAPI, UI/UX, Sketch, CSS, Swift, Cybersecurity",3
+180,user_180,"Django, Spring, TensorFlow, SQL, Python, Cybersecurity",1
+181,user_181,"Vue, Python, TensorFlow",0
+182,user_182,"CSS, Kafka, Solidity, PyTorch, SQL, PostgreSQL",6
+183,user_183,"PyTorch, CSS, Azure, Android SDK",0
+184,user_184,"Android SDK, HTML, Spark, Django",1
+185,user_185,"Python, C++, Node.js, Go, Sketch, NLP",6
+186,user_186,"SQL, MongoDB, Airflow, UI/UX",0
+187,user_187,"Java, MySQL, Kotlin, Azure, Docker",0
+188,user_188,"Hadoop, Blockchain, Agile, C#, NLP",7
+189,user_189,"Cybersecurity, Hadoop, Angular, Flask, React, Android SDK",0
+190,user_190,"TensorFlow, Web3, Django, HTML, Android SDK",4
+191,user_191,"Node.js, PostgreSQL, Sketch",4
+192,user_192,"PyTorch, Cybersecurity, CI/CD, TensorFlow",3
+193,user_193,"Sketch, Python, TensorFlow, Kotlin, Web3",3
+194,user_194,"React, Cybersecurity, Kafka, Java, SQL, Vue, Web3",4
+195,user_195,"GCP, Kotlin, JavaScript, Angular, Docker",5
+196,user_196,"CSS, Figma, Deep Learning, GCP, FastAPI, Web3",3
+197,user_197,"Automation Testing, Airflow, Figma, CI/CD, Deep Learning, Swift",6
+198,user_198,"Figma, Java, UI/UX, JavaScript",6
+199,user_199,"Docker, React, UI/UX, Python",0
+200,user_200,"Cybersecurity, Node.js, CSS, Agile, MySQL",2
+201,user_201,"C++, JavaScript, Vue, Machine Learning, Spark, Solidity, Airflow",7
+202,user_202,"TensorFlow, Solidity, Cybersecurity, Spark, Selenium, HTML",0
+203,user_203,"Django, Node.js, Azure, Java",1
+204,user_204,"Node.js, CSS, Hadoop, Azure",0
+205,user_205,"MongoDB, NLP, Docker",1
+206,user_206,"GCP, Machine Learning, Solidity, Go, Spark, Docker, Angular",7
+207,user_207,"SQL, Django, AWS, Deep Learning, Solidity",5
+208,user_208,"Deep Learning, SQL, C++, Machine Learning, Figma",6
+209,user_209,"Kafka, CI/CD, NLP, Django",6
+210,user_210,"GCP, Selenium, PyTorch, Kubernetes, AWS, JIRA",5
+211,user_211,"Hadoop, Airflow, Docker, CSS, Blockchain, JavaScript",0
+212,user_212,"GCP, HTML, Cybersecurity, Flask, Machine Learning, Hadoop, NLP",2
+213,user_213,"Kubernetes, Swift, C++",5
+214,user_214,"UI/UX, MongoDB, Java",6
+215,user_215,"Spring, SQL, AWS, CI/CD, Django, MongoDB",1
+216,user_216,"Deep Learning, Flask, Hadoop, FastAPI",3
+217,user_217,"Blockchain, iOS SDK, HTML, CSS, SQL, GCP, Kubernetes",7
+218,user_218,"PyTorch, GCP, NLP, CI/CD, CSS, Sketch, Node.js",5
+219,user_219,"Kubernetes, Docker, AWS, MySQL, Selenium",7
+220,user_220,"SQL, iOS SDK, C#, JIRA",2
+221,user_221,"Angular, AWS, Agile, JavaScript",0
+222,user_222,"JIRA, Android SDK, Sketch",2
+223,user_223,"Angular, MongoDB, Airflow, UI/UX, Solidity",1
+224,user_224,"Docker, Airflow, GCP, NLP, MongoDB, Python",2
+225,user_225,"Swift, Airflow, Angular, C#",7
+226,user_226,"FastAPI, Java, Solidity, Angular, C++, PyTorch, Flask",2
+227,user_227,"UI/UX, Flask, Airflow, Sketch",7
+228,user_228,"Solidity, Figma, Web3, Kotlin",4
+229,user_229,"Go, Flask, Swift",3
+230,user_230,"Spark, Hadoop, Android SDK, Spring, SQL, Agile, Sketch",2
+231,user_231,"Cybersecurity, CSS, Spark, Azure, React",6
+232,user_232,"Angular, Java, Android SDK",2
+233,user_233,"Solidity, Cybersecurity, iOS SDK, Airflow, MySQL, Angular, HTML",6
+234,user_234,"Kubernetes, MySQL, Vue, Kafka",5
+235,user_235,"HTML, Swift, Cybersecurity",4
+236,user_236,"Angular, Blockchain, Automation Testing, Sketch, Python, Hadoop, Flask",7
+237,user_237,"Docker, Spark, Sketch",2
+238,user_238,"Cybersecurity, Automation Testing, MongoDB, CSS",5
+239,user_239,"Cybersecurity, Sketch, React, HTML, Docker, Go",4
+240,user_240,"Machine Learning, Selenium, Hadoop, Flask, Spark, Python",4
+241,user_241,"Vue, Hadoop, Python, Kotlin",5
+242,user_242,"Flask, Deep Learning, Docker, Automation Testing, C++, UI/UX",7
+243,user_243,"Web3, GCP, Node.js, SQL, Kubernetes",2
+244,user_244,"Deep Learning, C++, Swift, PyTorch",2
+245,user_245,"Java, Python, Solidity, Agile, React, PostgreSQL",3
+246,user_246,"PostgreSQL, C++, Java",1
+247,user_247,"Kafka, CI/CD, Android SDK",6
+248,user_248,"Agile, PostgreSQL, Selenium, Automation Testing, Azure, MySQL",3
+249,user_249,"Kubernetes, Java, HTML, Node.js",4
+250,user_250,"Android SDK, Azure, React, Vue, PyTorch",3
+251,user_251,"Sketch, FastAPI, Node.js, Docker, Kafka",5
+252,user_252,"Deep Learning, Swift, CSS, Spring, Solidity, MySQL",4
+253,user_253,"Docker, Spring, CSS, PostgreSQL, CI/CD, Django",6
+254,user_254,"Angular, C++, Kafka",4
+255,user_255,"JavaScript, Web3, Hadoop, Machine Learning, AWS, Java",2
+256,user_256,"Figma, Machine Learning, Selenium, HTML, Spark",2
+257,user_257,"Docker, PostgreSQL, Hadoop, HTML, MongoDB, Machine Learning",4
+258,user_258,"Kafka, MySQL, C++, Android SDK",6
+259,user_259,"Sketch, PyTorch, NLP, AWS, Python, Vue",1
+260,user_260,"Angular, Machine Learning, Kubernetes, Hadoop",0
+261,user_261,"AWS, Selenium, JIRA, Kafka, iOS SDK, Vue, Go",7
+262,user_262,"Django, PostgreSQL, Blockchain, Figma",2
+263,user_263,"Vue, C++, PostgreSQL, Go, Selenium, React",2
+264,user_264,"Figma, CSS, MongoDB, PyTorch, Selenium",0
+265,user_265,"PostgreSQL, Azure, Go, Blockchain, Selenium, C#",7
+266,user_266,"Kafka, Spring, Python, PyTorch, FastAPI, CI/CD",3
+267,user_267,"C++, C#, Blockchain, Solidity, UI/UX, Azure, Flask",6
+268,user_268,"GCP, Java, Deep Learning, NLP, Sketch, Automation Testing",5
+269,user_269,"Swift, Python, Spark",0
+270,user_270,"Node.js, Android SDK, TensorFlow, Swift, PyTorch, Sketch",6
+271,user_271,"Azure, Hadoop, Blockchain",6
+272,user_272,"Vue, MongoDB, GCP, FastAPI",1
+273,user_273,"PyTorch, Web3, TensorFlow, Machine Learning, JavaScript",5
+274,user_274,"C++, Kotlin, Deep Learning, CI/CD, Kafka, GCP, Sketch",4
+275,user_275,"CSS, Docker, Django, Cybersecurity, TensorFlow, Python, Selenium",4
+276,user_276,"PostgreSQL, Selenium, UI/UX, Hadoop",5
+277,user_277,"CSS, Cybersecurity, Machine Learning, Blockchain, MySQL, Docker, Kafka",2
+278,user_278,"Docker, CI/CD, NLP",0
+279,user_279,"Android SDK, Spring, MySQL, Flask",4
+280,user_280,"Node.js, React, C++, Kotlin, C#",7
+281,user_281,"CSS, AWS, Spring",2
+282,user_282,"CSS, Node.js, Spark, Selenium, Cybersecurity, Kubernetes, Solidity",0
+283,user_283,"Sketch, Kubernetes, Flask",0
+284,user_284,"Django, MySQL, FastAPI, iOS SDK",3
+285,user_285,"UI/UX, Airflow, SQL",7
+286,user_286,"Java, AWS, Django, PostgreSQL",1
+287,user_287,"Django, C#, PostgreSQL, Blockchain, PyTorch, Go, Kafka",3
+288,user_288,"C++, Swift, JavaScript, Web3, React, Deep Learning, Kafka",4
+289,user_289,"Hadoop, Solidity, Go, Kubernetes, Machine Learning, AWS, JavaScript",3
+290,user_290,"CSS, Figma, Cybersecurity, Hadoop",3
+291,user_291,"Python, Swift, JavaScript, Flask, NLP, MongoDB, C++",5
+292,user_292,"Spark, AWS, Figma, Deep Learning, Kotlin, PostgreSQL, Angular",4
+293,user_293,"C++, Agile, FastAPI, Kotlin, Automation Testing, SQL, MySQL",6
+294,user_294,"MongoDB, Sketch, Deep Learning, Kotlin, Python, Web3, JIRA",5
+295,user_295,"Angular, JavaScript, PyTorch",0
+296,user_296,"HTML, PostgreSQL, Web3, Solidity, Sketch, Angular, Deep Learning",6
+297,user_297,"Python, Sketch, CSS, Solidity, Machine Learning, Airflow, Node.js",2
+298,user_298,"FastAPI, JIRA, Java",6
+299,user_299,"Spring, C#, Kafka, Flask",0
+300,user_300,"Web3, FastAPI, Django, HTML, Node.js, C#, Automation Testing",6
+301,user_301,"GCP, Machine Learning, Android SDK, UI/UX, Node.js",2
+302,user_302,"Kubernetes, Machine Learning, PyTorch, NLP, Agile",3
+303,user_303,"SQL, Kafka, Kubernetes, Kotlin, NLP",1
+304,user_304,"JIRA, Deep Learning, Vue, Machine Learning",4
+305,user_305,"UI/UX, Go, Node.js, Vue, Deep Learning, SQL",3
+306,user_306,"Blockchain, GCP, Selenium, Vue, Airflow, UI/UX",2
+307,user_307,"JavaScript, Kafka, PostgreSQL, Web3, C#",3
+308,user_308,"Kubernetes, Solidity, TensorFlow, Azure, C++, JavaScript",3
+309,user_309,"Go, Automation Testing, Kotlin",0
+310,user_310,"Spark, Solidity, TensorFlow, Kubernetes, GCP, CI/CD",6
+311,user_311,"Node.js, Azure, SQL, NLP",3
+312,user_312,"SQL, Kubernetes, PyTorch, Blockchain",0
+313,user_313,"TensorFlow, Flask, JavaScript, Hadoop, Kafka, Java",0
+314,user_314,"FastAPI, Selenium, Flask",6
+315,user_315,"PyTorch, Android SDK, Selenium, Spark, Sketch, Go, SQL",5
+316,user_316,"Web3, Kubernetes, Vue, Node.js, Docker",1
+317,user_317,"AWS, CSS, JavaScript",1
+318,user_318,"Kubernetes, Kotlin, MySQL, Azure, Web3, JavaScript, React",5
+319,user_319,"C++, FastAPI, Kafka, MongoDB, Spring, Python, Machine Learning",2
+320,user_320,"Hadoop, AWS, UI/UX, Machine Learning, Agile, iOS SDK, Figma",1
+321,user_321,"Cybersecurity, Docker, SQL, Machine Learning, Node.js, Figma, Kotlin",6
+322,user_322,"HTML, Python, MySQL, PostgreSQL, Flask",6
+323,user_323,"Vue, MySQL, Kubernetes, Django",1
+324,user_324,"PostgreSQL, iOS SDK, Web3, Node.js, Airflow, Kotlin",7
+325,user_325,"JavaScript, NLP, Deep Learning, MongoDB, CI/CD",4
+326,user_326,"JavaScript, CI/CD, Kubernetes, C#, JIRA, AWS",4
+327,user_327,"Python, Spark, Hadoop",5
+328,user_328,"Spark, TensorFlow, Deep Learning, Blockchain, Swift, GCP",2
+329,user_329,"CI/CD, Go, Node.js",5
+330,user_330,"FastAPI, Machine Learning, Spring, MongoDB, Hadoop, AWS, CI/CD",0
+331,user_331,"Swift, Node.js, Hadoop",1
+332,user_332,"Sketch, Web3, Vue",6
+333,user_333,"Node.js, GCP, Automation Testing, Kafka, Sketch, PyTorch, Spark",0
+334,user_334,"Swift, PyTorch, CSS, SQL",2
+335,user_335,"Agile, Python, Automation Testing, Figma, MySQL",4
+336,user_336,"HTML, Kafka, Hadoop, Deep Learning, JavaScript, Docker",4
+337,user_337,"Vue, Solidity, CSS",6
+338,user_338,"Web3, UI/UX, Angular, iOS SDK, FastAPI, Spark",0
+339,user_339,"JIRA, UI/UX, MongoDB, Sketch, Blockchain, C#, JavaScript",2
+340,user_340,"Django, Figma, CI/CD, SQL, AWS",4
+341,user_341,"GCP, UI/UX, Web3, Spring, SQL, Python, PostgreSQL",4
+342,user_342,"Web3, TensorFlow, Python, Flask",5
+343,user_343,"Python, C++, Machine Learning, C#, Agile, Kotlin",0
+344,user_344,"AWS, Cybersecurity, Automation Testing, SQL, Node.js",0
+345,user_345,"Android SDK, Cybersecurity, C#, PyTorch, Vue",7
+346,user_346,"NLP, PyTorch, Solidity, C#, Figma, JIRA, SQL",1
+347,user_347,"Docker, Django, Figma, C#, JIRA",1
+348,user_348,"CSS, TensorFlow, Docker, Azure, Machine Learning, MongoDB, Blockchain",4
+349,user_349,"AWS, Spark, Angular, CSS, Kafka",6
+350,user_350,"Web3, NLP, FastAPI, Azure, Hadoop, Blockchain",1
+351,user_351,"Automation Testing, Android SDK, Kubernetes, Node.js, MongoDB, Flask, Solidity",1
+352,user_352,"Python, Sketch, Web3, CI/CD, Flask, C++, UI/UX",2
+353,user_353,"JIRA, C++, React, Angular, PostgreSQL, Solidity, CI/CD",1
+354,user_354,"PostgreSQL, CI/CD, Flask, Deep Learning",3
+355,user_355,"Android SDK, AWS, Solidity",7
+356,user_356,"Hadoop, Flask, NLP",5
+357,user_357,"Kotlin, Swift, HTML, PostgreSQL, Spark, Java",0
+358,user_358,"MongoDB, Java, Web3, Selenium, C++, Spark",3
+359,user_359,"MongoDB, Agile, Java, Docker, Vue",1
+360,user_360,"React, Spring, Kubernetes, Cybersecurity",3
+361,user_361,"Cybersecurity, TensorFlow, Figma, Angular, Azure, C++, JIRA",3
+362,user_362,"Flask, Java, Azure, Blockchain, C++, Sketch, Docker",7
+363,user_363,"UI/UX, React, Flask",5
+364,user_364,"Vue, CI/CD, Airflow, Java",6
+365,user_365,"Agile, Python, PostgreSQL, Selenium",4
+366,user_366,"Django, AWS, Go, C#, CSS, Figma",4
+367,user_367,"iOS SDK, AWS, JIRA, Figma, JavaScript, GCP",2
+368,user_368,"NLP, Docker, FastAPI, Kafka, Kubernetes, Node.js, HTML",6
+369,user_369,"AWS, PyTorch, Machine Learning, Selenium, Vue",0
+370,user_370,"MongoDB, Web3, Docker, Node.js",3
+371,user_371,"Figma, Flask, MySQL",7
+372,user_372,"Docker, JIRA, Hadoop, Java, CSS, Solidity",6
+373,user_373,"NLP, Vue, Agile, AWS, FastAPI",7
+374,user_374,"Spring, Machine Learning, Spark, Kubernetes, CSS, Java, NLP",5
+375,user_375,"Spring, Cybersecurity, Android SDK, C++, Flask",4
+376,user_376,"C#, CI/CD, Deep Learning, Sketch, Solidity, HTML, PyTorch",6
+377,user_377,"Spark, Python, Spring",6
+378,user_378,"Go, TensorFlow, Automation Testing, Kubernetes, CI/CD, Angular",7
+379,user_379,"TensorFlow, PyTorch, HTML, Node.js, CSS, JIRA",1
+380,user_380,"Figma, Solidity, Node.js",1
+381,user_381,"UI/UX, PostgreSQL, MongoDB, Android SDK, CI/CD, Docker, Flask",1
+382,user_382,"Selenium, GCP, JIRA, Kafka, CSS, SQL",4
+383,user_383,"Docker, MySQL, Web3, HTML",2
+384,user_384,"Python, Spark, PyTorch",3
+385,user_385,"Solidity, PostgreSQL, Go, SQL, MongoDB",2
+386,user_386,"Selenium, iOS SDK, PyTorch, Angular, Agile",5
+387,user_387,"Blockchain, Flask, MySQL, FastAPI",3
+388,user_388,"Spring, Azure, Web3, CSS, Kubernetes, Airflow, C#",0
+389,user_389,"Kubernetes, Hadoop, Kafka",3
+390,user_390,"CI/CD, TensorFlow, Web3, JavaScript, React, Solidity",0
+391,user_391,"Swift, NLP, C#",0
+392,user_392,"Java, Agile, Hadoop, Blockchain, Angular, Web3, Cybersecurity",1
+393,user_393,"C++, React, Hadoop, SQL",7
+394,user_394,"Java, Python, JIRA, CSS, Airflow, CI/CD, Android SDK",7
+395,user_395,"Deep Learning, Azure, Cybersecurity, Machine Learning, HTML, Angular, Kotlin",0
+396,user_396,"FastAPI, Agile, Kotlin, MySQL",4
+397,user_397,"Solidity, AWS, Python, Swift, MongoDB",7
+398,user_398,"Kotlin, PostgreSQL, MySQL, Agile, Node.js, Go, UI/UX",3
+399,user_399,"AWS, Figma, Solidity, Automation Testing, Web3, Java, MySQL",7
+400,user_400,"Agile, TensorFlow, Airflow, Django, Web3",7
+401,user_401,"UI/UX, iOS SDK, Kafka, Django, Java",7
+402,user_402,"CI/CD, Flask, React, MongoDB, C#, Spark",1
+403,user_403,"Cybersecurity, Automation Testing, Android SDK, Flask, TensorFlow",7
+404,user_404,"Node.js, MySQL, Spark",0
+405,user_405,"NLP, HTML, Deep Learning, CSS, Cybersecurity, Angular, PostgreSQL",7
+406,user_406,"Go, Node.js, Azure, Cybersecurity, AWS, Figma",2
+407,user_407,"Kotlin, Django, CI/CD",2
+408,user_408,"Blockchain, SQL, Kafka, Airflow",5
+409,user_409,"Go, Machine Learning, Cybersecurity",7
+410,user_410,"PyTorch, Spark, Azure, Web3, Angular, Django",2
+411,user_411,"Swift, SQL, Airflow, iOS SDK, Angular, Kubernetes, AWS",4
+412,user_412,"Machine Learning, MySQL, PyTorch, FastAPI, TensorFlow, Blockchain",0
+413,user_413,"SQL, Django, MySQL, CSS, Node.js",6
+414,user_414,"Automation Testing, Hadoop, Cybersecurity, Android SDK, TensorFlow, Vue, Python",5
+415,user_415,"JIRA, Sketch, Kubernetes, Python, JavaScript, Go",7
+416,user_416,"Flask, Swift, CI/CD, TensorFlow, JIRA, iOS SDK, Kafka",3
+417,user_417,"Django, MySQL, iOS SDK",1
+418,user_418,"Angular, C#, Blockchain, JIRA, Machine Learning",5
+419,user_419,"Android SDK, Go, JavaScript",7
+420,user_420,"Airflow, UI/UX, Spark, React, JavaScript, Web3",0
+421,user_421,"Django, MongoDB, Flask, Java",7
+422,user_422,"HTML, Kafka, Python, Kubernetes, Azure",7
+423,user_423,"Vue, MySQL, Angular",5
+424,user_424,"Figma, Solidity, Automation Testing, Swift, SQL",6
+425,user_425,"C++, Kubernetes, Blockchain, SQL",6
+426,user_426,"Django, FastAPI, Azure",7
+427,user_427,"Android SDK, Cybersecurity, FastAPI",5
+428,user_428,"Docker, Web3, CI/CD, GCP, Solidity, Blockchain, Figma",2
+429,user_429,"Figma, Blockchain, Swift, AWS",6
+430,user_430,"FastAPI, C++, HTML, PostgreSQL",1
+431,user_431,"Android SDK, Spring, Sketch",4
+432,user_432,"iOS SDK, Docker, NLP, Flask, Spring, C++",5
+433,user_433,"MySQL, Agile, Go, NLP, SQL",1
+434,user_434,"Solidity, Kafka, Angular",5
+435,user_435,"Selenium, Solidity, JavaScript",6
+436,user_436,"Angular, Django, Azure, Kubernetes, Kafka, Hadoop",3
+437,user_437,"Android SDK, Django, Hadoop",4
+438,user_438,"Java, Sketch, Android SDK, TensorFlow",5
+439,user_439,"Angular, Blockchain, Kotlin, JavaScript, C#, CI/CD, Node.js",0
+440,user_440,"Docker, FastAPI, Spring, UI/UX",4
+441,user_441,"MongoDB, Machine Learning, Figma, CI/CD, TensorFlow, FastAPI, Sketch",6
+442,user_442,"Hadoop, Kafka, Solidity, Deep Learning, Automation Testing",5
+443,user_443,"Node.js, JavaScript, Figma, Selenium, Java",5
+444,user_444,"SQL, Java, PostgreSQL, HTML, NLP, Django",2
+445,user_445,"Flask, GCP, Docker, MySQL",6
+446,user_446,"Hadoop, Web3, Azure, PostgreSQL, Sketch, TensorFlow",4
+447,user_447,"Vue, Docker, Kotlin, Blockchain, Kubernetes, Agile",3
+448,user_448,"FastAPI, Django, Web3, GCP, Kubernetes",0
+449,user_449,"FastAPI, iOS SDK, Cybersecurity, Node.js, Sketch",1
+450,user_450,"Spark, Docker, FastAPI",0
+451,user_451,"JavaScript, NLP, JIRA, Docker, Hadoop, iOS SDK, Figma",1
+452,user_452,"Android SDK, Automation Testing, Machine Learning, Python, PostgreSQL, FastAPI",5
+453,user_453,"JavaScript, Android SDK, Azure, Python, TensorFlow, CI/CD, Automation Testing",2
+454,user_454,"Kotlin, AWS, iOS SDK, PyTorch, UI/UX, Django, Docker",4
+455,user_455,"Docker, Django, Swift, PostgreSQL, Azure, React, Hadoop",7
+456,user_456,"HTML, Agile, Automation Testing, React, Python, Azure, NLP",5
+457,user_457,"Kafka, AWS, NLP",7
+458,user_458,"C++, Flask, Selenium, JavaScript, Machine Learning",1
+459,user_459,"SQL, JIRA, Spring, Django",5
+460,user_460,"Sketch, TensorFlow, Blockchain",1
+461,user_461,"Kubernetes, Airflow, Django",2
+462,user_462,"Solidity, Python, SQL",7
+463,user_463,"Vue, Deep Learning, Cybersecurity, MongoDB",0
+464,user_464,"Deep Learning, Spark, Docker, Kotlin",2
+465,user_465,"Vue, PyTorch, Deep Learning, Sketch",3
+466,user_466,"Node.js, Sketch, PostgreSQL, Cybersecurity",6
+467,user_467,"Azure, Sketch, Node.js, CSS, Flask",6
+468,user_468,"PyTorch, Hadoop, Angular, HTML, C++, MongoDB, Node.js",5
+469,user_469,"iOS SDK, Agile, Sketch",3
+470,user_470,"JIRA, Blockchain, Java",1
+471,user_471,"PostgreSQL, Go, Swift, NLP, MySQL",2
+472,user_472,"iOS SDK, Spark, C++, Web3, SQL, UI/UX",2
+473,user_473,"Go, AWS, React, FastAPI, Java, Kafka",6
+474,user_474,"GCP, Deep Learning, PostgreSQL, MongoDB, iOS SDK, PyTorch, Hadoop",6
+475,user_475,"Android SDK, MySQL, NLP, Airflow, Kafka, TensorFlow, Deep Learning",0
+476,user_476,"AWS, Solidity, NLP, CI/CD, FastAPI",2
+477,user_477,"FastAPI, Spark, PostgreSQL",4
+478,user_478,"Deep Learning, GCP, HTML, Kubernetes, Blockchain",4
+479,user_479,"SQL, Hadoop, TensorFlow, FastAPI",3
+480,user_480,"HTML, CI/CD, Azure, Python, Spring, Kubernetes, Swift",4
+481,user_481,"NLP, Spring, CI/CD, Spark, PyTorch",3
+482,user_482,"Airflow, Web3, Sketch, MongoDB, TensorFlow, AWS",2
+483,user_483,"C#, TensorFlow, Automation Testing, Java, Solidity",1
+484,user_484,"Solidity, Flask, React, AWS",6
+485,user_485,"CSS, Vue, Deep Learning",3
+486,user_486,"Kafka, CSS, UI/UX, MongoDB, C++, Java",6
+487,user_487,"Android SDK, React, Figma, Node.js",7
+488,user_488,"Django, MySQL, PostgreSQL",1
+489,user_489,"TensorFlow, Android SDK, Go, Python, Web3, C++, Deep Learning",2
+490,user_490,"Swift, Flask, Spark, FastAPI",2
+491,user_491,"Deep Learning, Kubernetes, Machine Learning",3
+492,user_492,"PostgreSQL, Blockchain, Kotlin, SQL, PyTorch, UI/UX",4
+493,user_493,"PostgreSQL, Airflow, Figma, MongoDB, Docker, Sketch, Node.js",6
+494,user_494,"NLP, Go, Hadoop, FastAPI, Docker, Web3",0
+495,user_495,"CI/CD, GCP, SQL, PostgreSQL",7
+496,user_496,"React, Python, Web3, Automation Testing, Blockchain, Machine Learning",5
+497,user_497,"MongoDB, TensorFlow, MySQL, NLP",6
+498,user_498,"Web3, CI/CD, PyTorch, C#, Automation Testing, MySQL, Go",2
+499,user_499,"SQL, Deep Learning, Go, JavaScript, Android SDK, iOS SDK",2
+500,user_500,"Solidity, Blockchain, CSS, NLP",7
+501,user_501,"Automation Testing, Kotlin, C#, MySQL, Swift, CI/CD, Python",5
+502,user_502,"Solidity, Swift, Angular, Flask, NLP, Automation Testing, Kotlin",4
+503,user_503,"Airflow, Spark, SQL, AWS, C#, Agile",5
+504,user_504,"Automation Testing, Airflow, Java, Agile, Go",1
+505,user_505,"React, Android SDK, Machine Learning, CSS, NLP, PostgreSQL",1
+506,user_506,"Automation Testing, Spring, Python, MongoDB, PyTorch, Android SDK",1
+507,user_507,"HTML, Kafka, C++, Android SDK, Azure, Kubernetes, NLP",4
+508,user_508,"Spark, MySQL, Spring, Vue, Flask, Go, MongoDB",1
+509,user_509,"Spring, React, Hadoop",5
+510,user_510,"JavaScript, Selenium, JIRA, Kubernetes, Automation Testing, TensorFlow, Airflow",6
+511,user_511,"iOS SDK, CSS, Docker, Solidity, MySQL",1
+512,user_512,"Spring, React, TensorFlow, Airflow, Deep Learning",5
+513,user_513,"Solidity, GCP, Vue, Python, Swift, Angular, CI/CD",7
+514,user_514,"AWS, Vue, Agile, Automation Testing",0
+515,user_515,"FastAPI, iOS SDK, MySQL, CSS",2
+516,user_516,"PyTorch, Docker, iOS SDK",0
+517,user_517,"CI/CD, Node.js, Go, MySQL",6
+518,user_518,"MongoDB, PyTorch, Deep Learning, FastAPI",4
+519,user_519,"Node.js, HTML, Android SDK",0
+520,user_520,"Solidity, CSS, iOS SDK, GCP",1
+521,user_521,"Swift, CSS, Flask",4
+522,user_522,"UI/UX, Vue, Swift, Kubernetes, MySQL, Angular",4
+523,user_523,"Swift, Spring, Automation Testing",1
+524,user_524,"Kotlin, Node.js, Sketch, FastAPI, Automation Testing, C++, CSS",3
+525,user_525,"C++, Django, Blockchain, NLP",2
+526,user_526,"Solidity, Flask, PyTorch, CSS, Blockchain, C#, Node.js",6
+527,user_527,"JIRA, Web3, GCP, NLP, Vue",2
+528,user_528,"Airflow, AWS, Blockchain",4
+529,user_529,"Go, NLP, iOS SDK, Java, Flask, Azure",5
+530,user_530,"UI/UX, CSS, Android SDK, FastAPI, SQL",3
+531,user_531,"Selenium, Vue, MySQL, Automation Testing, Kafka, Cybersecurity, Python",3
+532,user_532,"Angular, Solidity, Django, Kafka, TensorFlow, JavaScript",2
+533,user_533,"CI/CD, Kafka, JIRA, Spark, Sketch",1
+534,user_534,"Kafka, Vue, CSS, MongoDB, HTML",7
+535,user_535,"Docker, MongoDB, Go, SQL, iOS SDK, Flask",2
+536,user_536,"Vue, Blockchain, Machine Learning, Go, C++, Spark, Sketch",1
+537,user_537,"Docker, Django, PostgreSQL, Automation Testing",5
+538,user_538,"NLP, iOS SDK, AWS, PyTorch, Vue, Java, PostgreSQL",6
+539,user_539,"CSS, UI/UX, Flask, Hadoop",3
+540,user_540,"Azure, PostgreSQL, Kafka, JavaScript, Airflow, Figma, TensorFlow",1
+541,user_541,"Node.js, JIRA, JavaScript",5
+542,user_542,"JIRA, Machine Learning, C++, JavaScript, Airflow, Android SDK, Figma",5
+543,user_543,"Spark, AWS, TensorFlow, UI/UX, Airflow, MongoDB",5
+544,user_544,"Vue, Docker, PyTorch, C++, Hadoop, Sketch, Swift",4
+545,user_545,"MySQL, Sketch, SQL",5
+546,user_546,"Swift, Go, Flask, Android SDK, Hadoop, Machine Learning",0
+547,user_547,"C++, Flask, Spark",4
+548,user_548,"Selenium, Automation Testing, Docker",2
+549,user_549,"Spark, Go, Solidity, HTML",5
+550,user_550,"Python, Django, C#, JavaScript, Docker, Spring, NLP",4
+551,user_551,"SQL, Figma, PostgreSQL, Kotlin, JIRA, Kubernetes",4
+552,user_552,"Deep Learning, Selenium, Agile, Java, GCP, Azure",3
+553,user_553,"Airflow, NLP, React, Web3, Flask, Python, Machine Learning",1
+554,user_554,"CI/CD, C#, CSS",3
+555,user_555,"PostgreSQL, AWS, Automation Testing, Blockchain",1
+556,user_556,"Kubernetes, SQL, Selenium",1
+557,user_557,"JIRA, Django, Kotlin, Spring, NLP",2
+558,user_558,"MongoDB, Web3, Deep Learning, PostgreSQL, PyTorch, iOS SDK, Automation Testing",4
+559,user_559,"SQL, Hadoop, PyTorch, MySQL, Deep Learning, C++",3
+560,user_560,"Selenium, Kotlin, React, UI/UX, Spring",0
+561,user_561,"GCP, Automation Testing, CSS, Azure, SQL, Selenium, Figma",2
+562,user_562,"Django, Airflow, Deep Learning",1
+563,user_563,"Swift, HTML, Kubernetes",0
+564,user_564,"Kubernetes, NLP, Deep Learning, JavaScript, Spring, C++, Spark",6
+565,user_565,"HTML, Figma, PostgreSQL, Vue, GCP, JavaScript",2
+566,user_566,"MongoDB, HTML, Angular, GCP, Python, Swift",4
+567,user_567,"Spark, Spring, Machine Learning, Solidity, Hadoop, Android SDK, C++",7
+568,user_568,"MongoDB, CSS, UI/UX, C#, Selenium",5
+569,user_569,"GCP, Spark, Flask, Kotlin",0
+570,user_570,"FastAPI, Go, CI/CD, Android SDK, Django",4
+571,user_571,"Spark, Sketch, Azure",7
+572,user_572,"Flask, NLP, Android SDK, Figma, MySQL",6
+573,user_573,"Flask, PyTorch, Go, Web3, JavaScript",0
+574,user_574,"PyTorch, Automation Testing, AWS, PostgreSQL",7
+575,user_575,"Node.js, Deep Learning, Machine Learning, Selenium, Kafka, CI/CD, C++",1
+576,user_576,"GCP, Airflow, Machine Learning, Vue, C#, FastAPI",2
+577,user_577,"React, C#, Swift, SQL",2
+578,user_578,"Deep Learning, JavaScript, Machine Learning, MySQL, Kubernetes, Spark, Figma",7
+579,user_579,"Java, PyTorch, Web3, MongoDB, FastAPI, Swift, Kafka",2
+580,user_580,"GCP, Blockchain, UI/UX, Vue, Node.js",6
+581,user_581,"iOS SDK, Docker, Hadoop",5
+582,user_582,"MongoDB, UI/UX, C++, Kafka, React, CSS",3
+583,user_583,"Kotlin, Deep Learning, MySQL",5
+584,user_584,"SQL, Docker, Kafka, iOS SDK",0
+585,user_585,"Blockchain, Azure, NLP, Kubernetes, Airflow, Swift, PyTorch",2
+586,user_586,"Blockchain, Sketch, Angular",3
+587,user_587,"Vue, Agile, Spring, HTML, Kubernetes",1
+588,user_588,"Kafka, GCP, Solidity, UI/UX, Docker",0
+589,user_589,"Node.js, Machine Learning, PostgreSQL, Angular",4
+590,user_590,"Deep Learning, Java, Python, Automation Testing, JIRA, Kubernetes, C#",2
+591,user_591,"C#, Figma, Airflow, iOS SDK, Sketch, Go, Hadoop",6
+592,user_592,"HTML, SQL, React, Node.js, Kubernetes",1
+593,user_593,"NLP, Automation Testing, Machine Learning",4
+594,user_594,"Python, Django, Deep Learning, Docker, Web3, C++",5
+595,user_595,"NLP, Airflow, Python",5
+596,user_596,"GCP, JIRA, Agile",6
+597,user_597,"CSS, Automation Testing, JIRA",1
+598,user_598,"AWS, Figma, React, Deep Learning, JIRA, Vue",0
+599,user_599,"Docker, UI/UX, CSS, Cybersecurity",4
+600,user_600,"UI/UX, JavaScript, JIRA, Docker",3

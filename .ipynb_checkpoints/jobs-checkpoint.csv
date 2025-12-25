@@ -1,0 +1,1201 @@
+job_id,job_title,required_skills,required_experience_years,job_description
+1,Product Manager,"PostgreSQL, Docker, Figma, AWS, Go",4,Responsible for developing scalable applications.
+2,Product Manager,"Solidity, Swift, Docker, Figma",7,Responsible for developing scalable applications.
+3,Cloud Architect,"TensorFlow, C++, Deep Learning, NLP, Machine Learning, Vue",7,Implement automated testing and deployment pipelines.
+4,AI Engineer,"Selenium, Node.js, FastAPI, Spark, TensorFlow, CI/CD",2,Design and maintain cloud infrastructure.
+5,Android Developer,"Go, Agile, Android SDK, Flask, PostgreSQL, Vue",6,Design and maintain cloud infrastructure.
+6,UI/UX Designer,"Sketch, Blockchain, Go, Angular, Swift",0,Work with cross-functional teams to build high-quality software.
+7,Software Engineer,"Azure, Docker, NLP, Automation Testing",7,Implement automated testing and deployment pipelines.
+8,UI/UX Designer,"CSS, Node.js, MySQL, CI/CD",1,Participate in code reviews and improve system efficiency.
+9,Product Manager,"Deep Learning, Docker, Agile",3,Participate in code reviews and improve system efficiency.
+10,Software Engineer,"Spring, Solidity, Django",3,Work with cross-functional teams to build high-quality software.
+11,Cloud Architect,"Solidity, MongoDB, Blockchain, Kafka, Swift",2,Work with cross-functional teams to build high-quality software.
+12,Data Engineer,"Agile, CSS, Figma, Selenium, Blockchain, Flask",0,Participate in code reviews and improve system efficiency.
+13,Backend Developer,"Flask, MySQL, HTML",0,Participate in code reviews and improve system efficiency.
+14,Full Stack Developer,"Selenium, Swift, JIRA, JavaScript",0,Responsible for developing scalable applications.
+15,Cloud Architect,"Web3, FastAPI, Blockchain, Docker",5,Implement automated testing and deployment pipelines.
+16,Data Engineer,"SQL, AWS, JIRA, GCP",1,Participate in code reviews and improve system efficiency.
+17,Software Engineer,"C++, JavaScript, SQL, Python, Web3",1,Participate in code reviews and improve system efficiency.
+18,Product Manager,"Cybersecurity, Automation Testing, Angular, Agile, Flask",1,Implement automated testing and deployment pipelines.
+19,Android Developer,"UI/UX, Azure, Flask, Swift, Android SDK",0,Work with cross-functional teams to build high-quality software.
+20,iOS Developer,"GCP, Docker, Machine Learning, C++",3,Participate in code reviews and improve system efficiency.
+21,UI/UX Designer,"Selenium, Agile, CSS, Go",2,Work with cross-functional teams to build high-quality software.
+22,Frontend Developer,"PostgreSQL, Kafka, JavaScript, Agile",7,Work with cross-functional teams to build high-quality software.
+23,Cloud Architect,"React, Azure, Cybersecurity",1,Responsible for developing scalable applications.
+24,Frontend Developer,"JavaScript, Kafka, SQL, Automation Testing, NLP, Kubernetes",3,Design and maintain cloud infrastructure.
+25,DevOps Engineer,"JavaScript, iOS SDK, UI/UX, Cybersecurity, Kafka, NLP",5,Design and maintain cloud infrastructure.
+26,QA Engineer,"AWS, Flask, Solidity, Go, PyTorch",3,Design and maintain cloud infrastructure.
+27,Software Engineer,"iOS SDK, React, Sketch, Web3, Node.js, Selenium",2,Develop and optimize machine learning models.
+28,Data Engineer,"Java, C++, PostgreSQL, Cybersecurity",2,Work with cross-functional teams to build high-quality software.
+29,iOS Developer,"FastAPI, UI/UX, Flask, Spring, C++",5,Design and maintain cloud infrastructure.
+30,UI/UX Designer,"Go, Airflow, UI/UX, AWS, CSS, Python",1,Design and maintain cloud infrastructure.
+31,Data Scientist,"Kubernetes, Deep Learning, Machine Learning, Spark",1,Develop and optimize machine learning models.
+32,Data Scientist,"Angular, Blockchain, C#, Go, PostgreSQL",0,Design and maintain cloud infrastructure.
+33,AI Engineer,"C++, SQL, Automation Testing, Angular, GCP",2,Work with cross-functional teams to build high-quality software.
+34,UI/UX Designer,"Docker, Airflow, Kubernetes",6,Responsible for developing scalable applications.
+35,UI/UX Designer,"PostgreSQL, Airflow, Kafka",0,Develop and optimize machine learning models.
+36,iOS Developer,"UI/UX, C++, Agile, Machine Learning, MongoDB, Docker",2,Work with cross-functional teams to build high-quality software.
+37,Frontend Developer,"Spark, Selenium, FastAPI, JavaScript, Node.js, Kotlin",2,Responsible for developing scalable applications.
+38,Frontend Developer,"Figma, AWS, Node.js, Blockchain, CI/CD, Flask",6,Design and maintain cloud infrastructure.
+39,AI Engineer,"Docker, Angular, Azure, AWS, Android SDK, Selenium",4,Design and maintain cloud infrastructure.
+40,DevOps Engineer,"Agile, HTML, Spark",2,Work with cross-functional teams to build high-quality software.
+41,Security Analyst,"HTML, GCP, Hadoop, Go, FastAPI, Docker",0,Design and maintain cloud infrastructure.
+42,QA Engineer,"NLP, Cybersecurity, Flask, React, Hadoop, Spring",3,Develop and optimize machine learning models.
+43,Backend Developer,"Vue, JIRA, Flask, Kotlin, JavaScript, Automation Testing",4,Work with cross-functional teams to build high-quality software.
+44,Frontend Developer,"Django, Swift, React, Solidity, MongoDB",1,Develop and optimize machine learning models.
+45,Data Scientist,"Node.js, React, Android SDK, Automation Testing",2,Responsible for developing scalable applications.
+46,Data Engineer,"Machine Learning, MySQL, NLP, JavaScript",2,Develop and optimize machine learning models.
+47,iOS Developer,"MongoDB, MySQL, Docker, Solidity, PyTorch, TensorFlow",2,Work with cross-functional teams to build high-quality software.
+48,Data Scientist,"Angular, C++, TensorFlow",2,Develop and optimize machine learning models.
+49,iOS Developer,"Android SDK, Blockchain, Java, FastAPI, Airflow",0,Participate in code reviews and improve system efficiency.
+50,Product Manager,"Kubernetes, C++, UI/UX",4,Participate in code reviews and improve system efficiency.
+51,Frontend Developer,"MongoDB, React, Figma, Python",3,Responsible for developing scalable applications.
+52,Data Engineer,"C#, Kafka, Agile, Machine Learning",3,Participate in code reviews and improve system efficiency.
+53,QA Engineer,"Machine Learning, FastAPI, GCP, Automation Testing",6,Work with cross-functional teams to build high-quality software.
+54,AI Engineer,"JIRA, Figma, NLP",3,Develop and optimize machine learning models.
+55,iOS Developer,"Figma, C#, Java, JIRA",4,Participate in code reviews and improve system efficiency.
+56,QA Engineer,"Airflow, Hadoop, Agile",2,Work with cross-functional teams to build high-quality software.
+57,Data Scientist,"Agile, NLP, SQL",3,Implement automated testing and deployment pipelines.
+58,Backend Developer,"CSS, Solidity, UI/UX, Vue, C++",1,Work with cross-functional teams to build high-quality software.
+59,Blockchain Developer,"Kotlin, SQL, Flask, MySQL",3,Design and maintain cloud infrastructure.
+60,QA Engineer,"NLP, C#, Kubernetes",6,Responsible for developing scalable applications.
+61,ML Engineer,"Java, iOS SDK, CI/CD, Airflow, Figma",0,Participate in code reviews and improve system efficiency.
+62,Product Manager,"PyTorch, iOS SDK, JavaScript, Kubernetes, Solidity",1,Design and maintain cloud infrastructure.
+63,iOS Developer,"Web3, Solidity, Hadoop",7,Implement automated testing and deployment pipelines.
+64,DevOps Engineer,"JavaScript, MongoDB, Figma, TensorFlow",0,Work with cross-functional teams to build high-quality software.
+65,Frontend Developer,"Docker, Automation Testing, Spring",7,Develop and optimize machine learning models.
+66,Security Analyst,"Java, Android SDK, Kubernetes, Deep Learning",3,Design and maintain cloud infrastructure.
+67,Data Engineer,"Spring, FastAPI, Machine Learning, PyTorch, Agile",2,Design and maintain cloud infrastructure.
+68,iOS Developer,"Swift, Hadoop, Figma, Kubernetes, Solidity",2,Develop and optimize machine learning models.
+69,Backend Developer,"Airflow, PostgreSQL, Web3, PyTorch",5,Responsible for developing scalable applications.
+70,Frontend Developer,"SQL, GCP, Azure, Web3, Kafka, AWS",0,Design and maintain cloud infrastructure.
+71,AI Engineer,"Go, MySQL, Android SDK",5,Responsible for developing scalable applications.
+72,ML Engineer,"NLP, Blockchain, Python, TensorFlow",2,Develop and optimize machine learning models.
+73,Cloud Architect,"TensorFlow, FastAPI, C#, NLP, CI/CD, Airflow",2,Develop and optimize machine learning models.
+74,Backend Developer,"Node.js, React, Swift, Android SDK, Spring",5,Participate in code reviews and improve system efficiency.
+75,QA Engineer,"NLP, FastAPI, Kubernetes, CSS",2,Design and maintain cloud infrastructure.
+76,Blockchain Developer,"HTML, SQL, Angular",1,Implement automated testing and deployment pipelines.
+77,QA Engineer,"Vue, NLP, iOS SDK, Node.js, TensorFlow",4,Work with cross-functional teams to build high-quality software.
+78,iOS Developer,"Machine Learning, C++, PostgreSQL, Web3",6,Responsible for developing scalable applications.
+79,AI Engineer,"Machine Learning, UI/UX, Node.js, JavaScript, Figma",5,Develop and optimize machine learning models.
+80,Data Scientist,"Android SDK, Sketch, UI/UX, AWS",5,Develop and optimize machine learning models.
+81,Backend Developer,"Web3, GCP, JavaScript, HTML, Sketch",5,Design and maintain cloud infrastructure.
+82,Backend Developer,"Django, UI/UX, Blockchain, GCP, Agile, SQL",3,Implement automated testing and deployment pipelines.
+83,Data Scientist,"Flask, Python, C#, Azure",7,Design and maintain cloud infrastructure.
+84,Android Developer,"Figma, GCP, Android SDK, CSS, MongoDB, Sketch",3,Implement automated testing and deployment pipelines.
+85,Security Analyst,"Spark, SQL, Figma, AWS, MySQL",5,Implement automated testing and deployment pipelines.
+86,Data Scientist,"Vue, C++, AWS, NLP, Airflow",1,Work with cross-functional teams to build high-quality software.
+87,Data Engineer,"NLP, Spring, Java, Deep Learning, Web3, Kafka",5,Responsible for developing scalable applications.
+88,AI Engineer,"Node.js, Spring, Deep Learning",7,Work with cross-functional teams to build high-quality software.
+89,Cloud Architect,"Blockchain, GCP, Spark, Flask, Figma",4,Responsible for developing scalable applications.
+90,Data Engineer,"React, Selenium, iOS SDK, Solidity",5,Responsible for developing scalable applications.
+91,QA Engineer,"TensorFlow, NLP, Docker, Spark, PyTorch",7,Develop and optimize machine learning models.
+92,Frontend Developer,"Selenium, Docker, UI/UX, GCP, Spark",7,Design and maintain cloud infrastructure.
+93,iOS Developer,"Python, C#, Airflow, Angular, PostgreSQL",1,Participate in code reviews and improve system efficiency.
+94,ML Engineer,"Kafka, C++, Swift, SQL, Android SDK",2,Participate in code reviews and improve system efficiency.
+95,Full Stack Developer,"Blockchain, TensorFlow, HTML, Go, JIRA",3,Responsible for developing scalable applications.
+96,Blockchain Developer,"CI/CD, Deep Learning, Java, PostgreSQL",5,Develop and optimize machine learning models.
+97,Software Engineer,"C#, Kafka, Agile",6,Design and maintain cloud infrastructure.
+98,Data Scientist,"Hadoop, Automation Testing, Django, Python, Cybersecurity, Swift",7,Implement automated testing and deployment pipelines.
+99,Backend Developer,"Node.js, JavaScript, C++",3,Develop and optimize machine learning models.
+100,UI/UX Designer,"GCP, MongoDB, SQL, Solidity",1,Implement automated testing and deployment pipelines.
+101,Backend Developer,"Vue, Kotlin, Django",5,Participate in code reviews and improve system efficiency.
+102,ML Engineer,"UI/UX, Machine Learning, Airflow",4,Work with cross-functional teams to build high-quality software.
+103,Backend Developer,"AWS, Go, PyTorch",5,Participate in code reviews and improve system efficiency.
+104,ML Engineer,"Hadoop, FastAPI, Node.js, Agile, Java",2,Implement automated testing and deployment pipelines.
+105,Full Stack Developer,"iOS SDK, Spark, Web3, Kubernetes, Node.js",1,Develop and optimize machine learning models.
+106,Security Analyst,"C++, Machine Learning, Python, Kotlin",7,Develop and optimize machine learning models.
+107,ML Engineer,"React, Angular, NLP",6,Design and maintain cloud infrastructure.
+108,iOS Developer,"JIRA, Web3, JavaScript, Automation Testing, Swift",4,Implement automated testing and deployment pipelines.
+109,QA Engineer,"Airflow, Django, Flask, CI/CD",5,Develop and optimize machine learning models.
+110,Security Analyst,"JIRA, AWS, iOS SDK",0,Participate in code reviews and improve system efficiency.
+111,Product Manager,"PostgreSQL, Agile, MySQL, PyTorch, JavaScript, JIRA",4,Participate in code reviews and improve system efficiency.
+112,Product Manager,"C#, Airflow, PostgreSQL, Django, UI/UX, Android SDK",1,Work with cross-functional teams to build high-quality software.
+113,Data Scientist,"FastAPI, Django, SQL, Spark, Angular",7,Develop and optimize machine learning models.
+114,Blockchain Developer,"Java, Deep Learning, Node.js, Figma, Android SDK",6,Work with cross-functional teams to build high-quality software.
+115,Data Engineer,"TensorFlow, SQL, Web3, Agile, PyTorch",4,Work with cross-functional teams to build high-quality software.
+116,Backend Developer,"Vue, Cybersecurity, Figma, JavaScript, CSS, UI/UX",6,Implement automated testing and deployment pipelines.
+117,DevOps Engineer,"Django, Flask, PyTorch, Kafka",2,Work with cross-functional teams to build high-quality software.
+118,ML Engineer,"Django, Spring, CI/CD, Cybersecurity, CSS, JavaScript",0,Work with cross-functional teams to build high-quality software.
+119,UI/UX Designer,"Docker, Agile, SQL",0,Responsible for developing scalable applications.
+120,Frontend Developer,"JavaScript, Azure, Figma, HTML",7,Implement automated testing and deployment pipelines.
+121,Cloud Architect,"iOS SDK, Azure, Go",7,Design and maintain cloud infrastructure.
+122,Data Scientist,"Flask, Selenium, Django, SQL, Angular",0,Work with cross-functional teams to build high-quality software.
+123,QA Engineer,"Figma, TensorFlow, MongoDB",5,Participate in code reviews and improve system efficiency.
+124,Product Manager,"GCP, Solidity, Blockchain, PostgreSQL",0,Responsible for developing scalable applications.
+125,Software Engineer,"Web3, iOS SDK, Kotlin, Flask",5,Design and maintain cloud infrastructure.
+126,ML Engineer,"Airflow, Blockchain, Deep Learning",2,Work with cross-functional teams to build high-quality software.
+127,Blockchain Developer,"GCP, Node.js, Angular, C++, HTML",1,Participate in code reviews and improve system efficiency.
+128,Product Manager,"AWS, Agile, FastAPI",7,Design and maintain cloud infrastructure.
+129,iOS Developer,"MySQL, Agile, Java, Node.js, Airflow, Automation Testing",4,Work with cross-functional teams to build high-quality software.
+130,Security Analyst,"SQL, FastAPI, Flask",7,Participate in code reviews and improve system efficiency.
+131,iOS Developer,"FastAPI, Automation Testing, CSS, Blockchain, C++",4,Participate in code reviews and improve system efficiency.
+132,Security Analyst,"SQL, Blockchain, GCP, Sketch, Cybersecurity, Node.js",1,Work with cross-functional teams to build high-quality software.
+133,Blockchain Developer,"React, SQL, Android SDK",3,Work with cross-functional teams to build high-quality software.
+134,Full Stack Developer,"C#, Node.js, Cybersecurity, Hadoop, Android SDK",3,Develop and optimize machine learning models.
+135,Data Engineer,"CSS, Spring, Kotlin, Django",5,Design and maintain cloud infrastructure.
+136,Cloud Architect,"Go, Docker, Kotlin, Blockchain, Python",7,Develop and optimize machine learning models.
+137,Data Scientist,"Angular, GCP, Blockchain, Java",4,Work with cross-functional teams to build high-quality software.
+138,UI/UX Designer,"Sketch, PyTorch, GCP, Swift",6,Responsible for developing scalable applications.
+139,QA Engineer,"Python, Hadoop, SQL, Django",7,Responsible for developing scalable applications.
+140,AI Engineer,"C#, Hadoop, Kafka, Azure",7,Implement automated testing and deployment pipelines.
+141,Blockchain Developer,"Swift, CSS, Machine Learning, Solidity, Node.js, Kafka",4,Develop and optimize machine learning models.
+142,Security Analyst,"GCP, MongoDB, Go, TensorFlow",0,Work with cross-functional teams to build high-quality software.
+143,DevOps Engineer,"JavaScript, Machine Learning, Agile, UI/UX, Kafka, iOS SDK",3,Design and maintain cloud infrastructure.
+144,Android Developer,"CI/CD, PyTorch, iOS SDK, JavaScript",2,Participate in code reviews and improve system efficiency.
+145,iOS Developer,"PyTorch, GCP, PostgreSQL, Java, Automation Testing, Deep Learning",1,Implement automated testing and deployment pipelines.
+146,Product Manager,"Android SDK, Kubernetes, Deep Learning, Azure, PyTorch",6,Implement automated testing and deployment pipelines.
+147,Product Manager,"iOS SDK, C#, Azure",1,Design and maintain cloud infrastructure.
+148,Cloud Architect,"MongoDB, GCP, C#, Sketch",7,Participate in code reviews and improve system efficiency.
+149,Product Manager,"PostgreSQL, Go, Android SDK, Spark, MongoDB, CI/CD",0,Develop and optimize machine learning models.
+150,Data Engineer,"Automation Testing, MySQL, Agile",3,Responsible for developing scalable applications.
+151,Software Engineer,"Agile, Airflow, JIRA, TensorFlow, PostgreSQL",7,Implement automated testing and deployment pipelines.
+152,Blockchain Developer,"Kotlin, Spark, Flask",4,Responsible for developing scalable applications.
+153,ML Engineer,"Solidity, Agile, Flask, Selenium, Vue",0,Design and maintain cloud infrastructure.
+154,QA Engineer,"C++, Blockchain, Vue, NLP, Automation Testing, Hadoop",6,Responsible for developing scalable applications.
+155,iOS Developer,"Machine Learning, SQL, FastAPI",5,Develop and optimize machine learning models.
+156,DevOps Engineer,"Vue, AWS, Automation Testing, Hadoop, Deep Learning",0,Design and maintain cloud infrastructure.
+157,Data Engineer,"Cybersecurity, Docker, CI/CD",1,Develop and optimize machine learning models.
+158,Cloud Architect,"AWS, iOS SDK, Java, Blockchain, Spark, React",2,Responsible for developing scalable applications.
+159,DevOps Engineer,"Azure, MySQL, CI/CD, Docker, GCP",6,Implement automated testing and deployment pipelines.
+160,Frontend Developer,"Web3, Machine Learning, NLP, Python, CSS",2,Participate in code reviews and improve system efficiency.
+161,Frontend Developer,"Go, Swift, UI/UX, Python, Django",1,Implement automated testing and deployment pipelines.
+162,Data Scientist,"Django, JIRA, Deep Learning, Sketch, PyTorch, Spark",1,Implement automated testing and deployment pipelines.
+163,DevOps Engineer,"C++, CI/CD, Solidity, GCP",4,Implement automated testing and deployment pipelines.
+164,Data Scientist,"Azure, Blockchain, C#, CI/CD, Automation Testing, Machine Learning",2,Work with cross-functional teams to build high-quality software.
+165,Full Stack Developer,"iOS SDK, TensorFlow, Spring, Deep Learning, NLP, AWS",6,Responsible for developing scalable applications.
+166,DevOps Engineer,"Kotlin, Java, Selenium, Spring, Go",3,Implement automated testing and deployment pipelines.
+167,Android Developer,"Solidity, Blockchain, Swift, NLP, Selenium, CSS",0,Responsible for developing scalable applications.
+168,DevOps Engineer,"Figma, Node.js, UI/UX, Angular, JIRA",0,Develop and optimize machine learning models.
+169,Security Analyst,"Selenium, AWS, MySQL",7,Implement automated testing and deployment pipelines.
+170,Data Engineer,"Go, Figma, FastAPI, Angular, Docker, Kubernetes",2,Design and maintain cloud infrastructure.
+171,Backend Developer,"Agile, Solidity, Automation Testing, Deep Learning, Android SDK, Blockchain",4,Develop and optimize machine learning models.
+172,UI/UX Designer,"Vue, C++, Sketch, Docker, Flask, CSS",4,Work with cross-functional teams to build high-quality software.
+173,Blockchain Developer,"JIRA, Airflow, Figma",5,Participate in code reviews and improve system efficiency.
+174,iOS Developer,"NLP, CSS, Web3, PostgreSQL, C#",6,Develop and optimize machine learning models.
+175,Security Analyst,"Airflow, Azure, Figma",1,Participate in code reviews and improve system efficiency.
+176,Software Engineer,"Solidity, HTML, CI/CD, Cybersecurity, Spring, Airflow",0,Work with cross-functional teams to build high-quality software.
+177,AI Engineer,"Spring, Deep Learning, PostgreSQL, C#",7,Participate in code reviews and improve system efficiency.
+178,ML Engineer,"Django, GCP, PyTorch, JIRA, NLP, SQL",3,Develop and optimize machine learning models.
+179,Android Developer,"iOS SDK, React, Automation Testing, Cybersecurity, Spark",7,Participate in code reviews and improve system efficiency.
+180,Blockchain Developer,"iOS SDK, Hadoop, Swift, Machine Learning, Kotlin, MongoDB",7,Implement automated testing and deployment pipelines.
+181,ML Engineer,"Figma, JavaScript, Angular, Vue, GCP",5,Implement automated testing and deployment pipelines.
+182,QA Engineer,"Python, AWS, Java, Agile, HTML, Spark",0,Implement automated testing and deployment pipelines.
+183,UI/UX Designer,"Kafka, HTML, Agile, Solidity, MySQL, Blockchain",3,Design and maintain cloud infrastructure.
+184,Blockchain Developer,"SQL, PyTorch, NLP, MongoDB, Kubernetes",3,Design and maintain cloud infrastructure.
+185,Android Developer,"Django, Vue, Python",2,Design and maintain cloud infrastructure.
+186,ML Engineer,"UI/UX, Docker, Flask, AWS",1,Responsible for developing scalable applications.
+187,Full Stack Developer,"CSS, Agile, CI/CD, React, Kafka",3,Responsible for developing scalable applications.
+188,DevOps Engineer,"Solidity, JavaScript, SQL, MySQL, Docker, Sketch",3,Participate in code reviews and improve system efficiency.
+189,AI Engineer,"Deep Learning, JIRA, Java, Kubernetes, Web3, JavaScript",2,Participate in code reviews and improve system efficiency.
+190,Backend Developer,"Node.js, PostgreSQL, Java",1,Work with cross-functional teams to build high-quality software.
+191,Blockchain Developer,"Flask, Django, MySQL",3,Design and maintain cloud infrastructure.
+192,Cloud Architect,"MySQL, Deep Learning, Agile, Kafka",0,Design and maintain cloud infrastructure.
+193,ML Engineer,"Blockchain, Kafka, SQL, Automation Testing, NLP",4,Develop and optimize machine learning models.
+194,AI Engineer,"Spring, Android SDK, iOS SDK, MySQL",4,Participate in code reviews and improve system efficiency.
+195,Product Manager,"Blockchain, Spark, Figma, PyTorch, FastAPI",7,Participate in code reviews and improve system efficiency.
+196,AI Engineer,"MySQL, MongoDB, Angular, PostgreSQL, Sketch, Solidity",5,Develop and optimize machine learning models.
+197,ML Engineer,"Figma, Swift, Django, Cybersecurity, NLP",7,Responsible for developing scalable applications.
+198,AI Engineer,"Agile, HTML, NLP, Selenium",1,Work with cross-functional teams to build high-quality software.
+199,Security Analyst,"Automation Testing, Spring, Go",0,Develop and optimize machine learning models.
+200,AI Engineer,"HTML, Agile, Airflow, Hadoop, NLP",2,Responsible for developing scalable applications.
+201,Android Developer,"Blockchain, JIRA, Airflow",0,Develop and optimize machine learning models.
+202,Product Manager,"Blockchain, Angular, PostgreSQL, Selenium, PyTorch, HTML",7,Participate in code reviews and improve system efficiency.
+203,AI Engineer,"Blockchain, NLP, Docker, HTML, Django",1,Responsible for developing scalable applications.
+204,Frontend Developer,"Go, PyTorch, Node.js",1,Design and maintain cloud infrastructure.
+205,iOS Developer,"Sketch, Kubernetes, UI/UX, Docker, Angular",5,Participate in code reviews and improve system efficiency.
+206,Blockchain Developer,"NLP, HTML, Vue, C#, SQL, Docker",2,Work with cross-functional teams to build high-quality software.
+207,Product Manager,"Angular, Flask, C#, PyTorch, PostgreSQL",4,Develop and optimize machine learning models.
+208,Security Analyst,"Sketch, Python, Azure, PyTorch, Docker, FastAPI",1,Design and maintain cloud infrastructure.
+209,UI/UX Designer,"Android SDK, PyTorch, CI/CD, Azure, AWS",3,Participate in code reviews and improve system efficiency.
+210,Data Scientist,"Vue, Node.js, JIRA",2,Implement automated testing and deployment pipelines.
+211,Frontend Developer,"Airflow, NLP, FastAPI, Kafka",5,Responsible for developing scalable applications.
+212,Data Engineer,"JIRA, Hadoop, iOS SDK",2,Responsible for developing scalable applications.
+213,ML Engineer,"TensorFlow, Cybersecurity, UI/UX",1,Develop and optimize machine learning models.
+214,QA Engineer,"Angular, C#, Machine Learning, Django, Flask, Hadoop",3,Design and maintain cloud infrastructure.
+215,Product Manager,"TensorFlow, MySQL, Automation Testing, AWS, Kafka",0,Implement automated testing and deployment pipelines.
+216,Android Developer,"Angular, Cybersecurity, FastAPI",4,Implement automated testing and deployment pipelines.
+217,Android Developer,"C#, C++, NLP, Sketch",7,Develop and optimize machine learning models.
+218,Product Manager,"FastAPI, Web3, Django, NLP, Swift",0,Participate in code reviews and improve system efficiency.
+219,Security Analyst,"NLP, MySQL, FastAPI, Web3, UI/UX",2,Design and maintain cloud infrastructure.
+220,Frontend Developer,"MongoDB, FastAPI, Go, AWS, SQL",5,Participate in code reviews and improve system efficiency.
+221,Backend Developer,"Kotlin, Automation Testing, Cybersecurity, FastAPI",4,Implement automated testing and deployment pipelines.
+222,Blockchain Developer,"Flask, PostgreSQL, Kafka, Kubernetes, MySQL, Hadoop",1,Responsible for developing scalable applications.
+223,Security Analyst,"Figma, Python, Angular, Spark, HTML",0,Implement automated testing and deployment pipelines.
+224,Blockchain Developer,"Java, Spark, GCP, PostgreSQL, AWS",1,Develop and optimize machine learning models.
+225,Frontend Developer,"PostgreSQL, Deep Learning, MySQL",0,Design and maintain cloud infrastructure.
+226,AI Engineer,"Angular, Hadoop, Docker, Agile, Swift, React",7,Participate in code reviews and improve system efficiency.
+227,Security Analyst,"Node.js, MySQL, PyTorch",2,Develop and optimize machine learning models.
+228,ML Engineer,"JavaScript, Web3, Deep Learning",7,Implement automated testing and deployment pipelines.
+229,Full Stack Developer,"PostgreSQL, JIRA, UI/UX, Sketch, React, Figma",4,Responsible for developing scalable applications.
+230,Frontend Developer,"Vue, Solidity, HTML, Sketch, JIRA",5,Responsible for developing scalable applications.
+231,Security Analyst,"Kafka, AWS, Swift, Spark, Node.js, JavaScript",2,Participate in code reviews and improve system efficiency.
+232,Android Developer,"MongoDB, Agile, Flask",6,Responsible for developing scalable applications.
+233,DevOps Engineer,"Swift, CI/CD, HTML, PostgreSQL, Angular",1,Responsible for developing scalable applications.
+234,Backend Developer,"CI/CD, TensorFlow, React, Angular",3,Develop and optimize machine learning models.
+235,DevOps Engineer,"PyTorch, Angular, Figma, Automation Testing, Node.js, FastAPI",5,Responsible for developing scalable applications.
+236,Cloud Architect,"Azure, Swift, MySQL, CSS",0,Implement automated testing and deployment pipelines.
+237,iOS Developer,"Django, GCP, Machine Learning",4,Design and maintain cloud infrastructure.
+238,Blockchain Developer,"NLP, PyTorch, Node.js, MySQL, Azure, Automation Testing",5,Develop and optimize machine learning models.
+239,Cloud Architect,"Kafka, Web3, Docker, Hadoop, Azure",7,Participate in code reviews and improve system efficiency.
+240,QA Engineer,"UI/UX, C++, Hadoop",3,Participate in code reviews and improve system efficiency.
+241,Data Engineer,"PostgreSQL, React, FastAPI",7,Participate in code reviews and improve system efficiency.
+242,Product Manager,"FastAPI, C#, iOS SDK, Java, Sketch, Spring",4,Work with cross-functional teams to build high-quality software.
+243,Software Engineer,"C++, UI/UX, MySQL, Agile, Airflow",7,Work with cross-functional teams to build high-quality software.
+244,ML Engineer,"Go, AWS, MySQL, SQL, C#",3,Participate in code reviews and improve system efficiency.
+245,Full Stack Developer,"Android SDK, MongoDB, PyTorch, Figma, iOS SDK",3,Participate in code reviews and improve system efficiency.
+246,Data Engineer,"SQL, HTML, Spring, CSS, Deep Learning, Agile",7,Participate in code reviews and improve system efficiency.
+247,Data Scientist,"PostgreSQL, GCP, Airflow",6,Develop and optimize machine learning models.
+248,Software Engineer,"Blockchain, Docker, Vue, Android SDK, Agile, Flask",3,Participate in code reviews and improve system efficiency.
+249,QA Engineer,"Kafka, Node.js, Kotlin, FastAPI",4,Responsible for developing scalable applications.
+250,Backend Developer,"UI/UX, Node.js, FastAPI, Kubernetes",0,Design and maintain cloud infrastructure.
+251,Data Scientist,"GCP, Machine Learning, Spark, AWS, Python",5,Participate in code reviews and improve system efficiency.
+252,AI Engineer,"Kotlin, NLP, Deep Learning, JavaScript, Kafka",1,Implement automated testing and deployment pipelines.
+253,UI/UX Designer,"Selenium, AWS, JavaScript, Android SDK",7,Implement automated testing and deployment pipelines.
+254,Cloud Architect,"Selenium, GCP, Machine Learning",5,Participate in code reviews and improve system efficiency.
+255,Product Manager,"JIRA, HTML, Figma, SQL",4,Responsible for developing scalable applications.
+256,Cloud Architect,"Docker, Kubernetes, Swift, Machine Learning",6,Develop and optimize machine learning models.
+257,Data Engineer,"Angular, Kubernetes, Selenium, CSS",4,Design and maintain cloud infrastructure.
+258,UI/UX Designer,"UI/UX, HTML, Go, Agile",6,Design and maintain cloud infrastructure.
+259,Android Developer,"Solidity, Swift, Flask, HTML",7,Responsible for developing scalable applications.
+260,DevOps Engineer,"Kafka, iOS SDK, MongoDB, Web3",4,Responsible for developing scalable applications.
+261,DevOps Engineer,"iOS SDK, SQL, UI/UX, C++, Web3, C#",5,Develop and optimize machine learning models.
+262,Software Engineer,"Machine Learning, Angular, GCP, UI/UX",7,Implement automated testing and deployment pipelines.
+263,Blockchain Developer,"Kotlin, Swift, Sketch",0,Work with cross-functional teams to build high-quality software.
+264,Software Engineer,"Figma, Azure, Web3, Java, Automation Testing, Vue",1,Implement automated testing and deployment pipelines.
+265,DevOps Engineer,"Node.js, iOS SDK, Airflow, AWS, CI/CD",3,Participate in code reviews and improve system efficiency.
+266,UI/UX Designer,"Azure, AWS, PostgreSQL",7,Design and maintain cloud infrastructure.
+267,Product Manager,"Android SDK, HTML, PyTorch",3,Work with cross-functional teams to build high-quality software.
+268,QA Engineer,"C#, Web3, Docker, Hadoop, Go, Figma",5,Develop and optimize machine learning models.
+269,AI Engineer,"TensorFlow, HTML, Django, Java",7,Responsible for developing scalable applications.
+270,DevOps Engineer,"CSS, PyTorch, Figma, Sketch",2,Participate in code reviews and improve system efficiency.
+271,Cloud Architect,"Node.js, NLP, Solidity, MySQL, Airflow, Sketch",7,Design and maintain cloud infrastructure.
+272,ML Engineer,"HTML, Airflow, C#, React, Figma, GCP",2,Work with cross-functional teams to build high-quality software.
+273,DevOps Engineer,"MySQL, Deep Learning, iOS SDK, Vue",0,Responsible for developing scalable applications.
+274,AI Engineer,"Vue, TensorFlow, iOS SDK, Agile, Machine Learning, JIRA",7,Responsible for developing scalable applications.
+275,Data Engineer,"Swift, MongoDB, Angular",5,Participate in code reviews and improve system efficiency.
+276,Data Scientist,"React, HTML, Airflow, Deep Learning, CI/CD, CSS",4,Implement automated testing and deployment pipelines.
+277,Data Engineer,"Sketch, GCP, Blockchain",1,Implement automated testing and deployment pipelines.
+278,Full Stack Developer,"Sketch, UI/UX, PyTorch, Spark, TensorFlow",0,Develop and optimize machine learning models.
+279,UI/UX Designer,"MySQL, Angular, Python, MongoDB",2,Responsible for developing scalable applications.
+280,Backend Developer,"NLP, Angular, HTML, SQL, C#, MongoDB",2,Participate in code reviews and improve system efficiency.
+281,UI/UX Designer,"Python, Agile, Figma, Automation Testing, Android SDK, PyTorch",0,Participate in code reviews and improve system efficiency.
+282,Android Developer,"FastAPI, Selenium, Node.js",5,Work with cross-functional teams to build high-quality software.
+283,QA Engineer,"Flask, Figma, Blockchain, Kubernetes",5,Implement automated testing and deployment pipelines.
+284,Security Analyst,"Solidity, CSS, Machine Learning",0,Implement automated testing and deployment pipelines.
+285,Frontend Developer,"Django, MongoDB, Cybersecurity, C++",6,Responsible for developing scalable applications.
+286,Blockchain Developer,"C#, Spark, Blockchain, React, FastAPI",3,Work with cross-functional teams to build high-quality software.
+287,Data Scientist,"Agile, CSS, AWS, Hadoop",2,Participate in code reviews and improve system efficiency.
+288,Cloud Architect,"PyTorch, Kotlin, Java, Hadoop, Docker",1,Work with cross-functional teams to build high-quality software.
+289,Frontend Developer,"Sketch, Blockchain, Hadoop",7,Implement automated testing and deployment pipelines.
+290,QA Engineer,"Go, FastAPI, NLP, AWS",3,Participate in code reviews and improve system efficiency.
+291,Blockchain Developer,"Figma, PyTorch, React, iOS SDK, PostgreSQL",5,Develop and optimize machine learning models.
+292,Data Scientist,"Blockchain, JavaScript, GCP, C#, SQL, iOS SDK",7,Responsible for developing scalable applications.
+293,Product Manager,"Selenium, Solidity, Kotlin, UI/UX",0,Participate in code reviews and improve system efficiency.
+294,Security Analyst,"Selenium, JIRA, Kafka",3,Participate in code reviews and improve system efficiency.
+295,Blockchain Developer,"Java, CSS, Blockchain, FastAPI",6,Participate in code reviews and improve system efficiency.
+296,Backend Developer,"Kafka, SQL, Java, AWS",3,Design and maintain cloud infrastructure.
+297,AI Engineer,"Agile, Android SDK, NLP, CI/CD",3,Implement automated testing and deployment pipelines.
+298,DevOps Engineer,"Azure, Android SDK, C++, Angular, Node.js, SQL",1,Responsible for developing scalable applications.
+299,ML Engineer,"HTML, Spring, Agile, Python, React, PostgreSQL",1,Participate in code reviews and improve system efficiency.
+300,UI/UX Designer,"Go, Swift, Flask, MongoDB, Automation Testing",5,Design and maintain cloud infrastructure.
+301,Product Manager,"Python, Kafka, Sketch, Selenium, UI/UX, Java",1,Develop and optimize machine learning models.
+302,Data Engineer,"Sketch, Azure, Solidity, Kubernetes",4,Work with cross-functional teams to build high-quality software.
+303,Full Stack Developer,"Kotlin, iOS SDK, Web3, PostgreSQL",4,Responsible for developing scalable applications.
+304,Security Analyst,"NLP, Go, Sketch, TensorFlow, Hadoop",5,Implement automated testing and deployment pipelines.
+305,UI/UX Designer,"Deep Learning, Hadoop, PyTorch, Node.js, Blockchain",1,Design and maintain cloud infrastructure.
+306,ML Engineer,"Spring, Angular, CI/CD, Kotlin, Node.js, Web3",5,Develop and optimize machine learning models.
+307,Full Stack Developer,"JIRA, Go, Swift, MySQL",5,Responsible for developing scalable applications.
+308,Android Developer,"PyTorch, UI/UX, HTML",1,Develop and optimize machine learning models.
+309,Android Developer,"JIRA, MongoDB, Hadoop, C#",2,Develop and optimize machine learning models.
+310,Frontend Developer,"Spring, Android SDK, Flask, React, UI/UX",5,Work with cross-functional teams to build high-quality software.
+311,ML Engineer,"Flask, Kafka, Kubernetes, Figma",6,Design and maintain cloud infrastructure.
+312,Software Engineer,"Blockchain, Kotlin, C#, Sketch, JavaScript",0,Implement automated testing and deployment pipelines.
+313,Security Analyst,"Kotlin, MySQL, Agile, C#",5,Participate in code reviews and improve system efficiency.
+314,Full Stack Developer,"Figma, Agile, Automation Testing, NLP, MongoDB",5,Responsible for developing scalable applications.
+315,UI/UX Designer,"FastAPI, NLP, Docker, PyTorch",3,Design and maintain cloud infrastructure.
+316,Data Scientist,"Spark, Kafka, JIRA, Azure, GCP",4,Implement automated testing and deployment pipelines.
+317,Security Analyst,"Figma, SQL, JavaScript, Deep Learning, Automation Testing, Django",7,Design and maintain cloud infrastructure.
+318,Cloud Architect,"CSS, HTML, PyTorch",1,Implement automated testing and deployment pipelines.
+319,iOS Developer,"GCP, Azure, Web3, Node.js, Django, Airflow",6,Design and maintain cloud infrastructure.
+320,Software Engineer,"Python, C#, JIRA, Django",6,Work with cross-functional teams to build high-quality software.
+321,Blockchain Developer,"CSS, Figma, Go, SQL",0,Implement automated testing and deployment pipelines.
+322,Product Manager,"Spark, MongoDB, AWS",2,Participate in code reviews and improve system efficiency.
+323,AI Engineer,"Spring, CSS, Node.js",2,Develop and optimize machine learning models.
+324,Android Developer,"AWS, Angular, Kubernetes, Vue",7,Work with cross-functional teams to build high-quality software.
+325,Blockchain Developer,"Kotlin, Flask, Airflow, AWS, Docker",0,Work with cross-functional teams to build high-quality software.
+326,QA Engineer,"Spark, Django, FastAPI, Angular, GCP, Hadoop",3,Participate in code reviews and improve system efficiency.
+327,AI Engineer,"Angular, Solidity, Kotlin",7,Work with cross-functional teams to build high-quality software.
+328,AI Engineer,"C#, Machine Learning, Azure, iOS SDK",5,Design and maintain cloud infrastructure.
+329,AI Engineer,"TensorFlow, Web3, Airflow, Sketch",4,Implement automated testing and deployment pipelines.
+330,Data Scientist,"Kotlin, Automation Testing, C++, Web3, Airflow, MySQL",4,Design and maintain cloud infrastructure.
+331,Blockchain Developer,"Django, PostgreSQL, Kotlin, Spring, Python",6,Participate in code reviews and improve system efficiency.
+332,Data Engineer,"Angular, Airflow, Selenium, Web3",0,Work with cross-functional teams to build high-quality software.
+333,Data Engineer,"Selenium, CI/CD, Kubernetes, iOS SDK, Blockchain",0,Implement automated testing and deployment pipelines.
+334,Full Stack Developer,"TensorFlow, Docker, Kotlin, Django, C#",7,Participate in code reviews and improve system efficiency.
+335,Full Stack Developer,"Kafka, Machine Learning, PyTorch",2,Work with cross-functional teams to build high-quality software.
+336,Data Scientist,"SQL, Kotlin, JavaScript, UI/UX, Solidity",3,Work with cross-functional teams to build high-quality software.
+337,Blockchain Developer,"FastAPI, Selenium, JIRA, Web3, Python, TensorFlow",6,Responsible for developing scalable applications.
+338,ML Engineer,"Web3, Swift, CI/CD, JavaScript, Spark",6,Develop and optimize machine learning models.
+339,Frontend Developer,"Automation Testing, React, PyTorch, Cybersecurity",5,Design and maintain cloud infrastructure.
+340,Data Engineer,"TensorFlow, Spring, Spark, Hadoop, JavaScript",6,Develop and optimize machine learning models.
+341,Security Analyst,"Swift, Cybersecurity, Automation Testing, Selenium, CI/CD, GCP",2,Implement automated testing and deployment pipelines.
+342,Full Stack Developer,"Docker, MongoDB, Hadoop, UI/UX",6,Responsible for developing scalable applications.
+343,Android Developer,"JIRA, AWS, Blockchain, iOS SDK",0,Implement automated testing and deployment pipelines.
+344,Frontend Developer,"PostgreSQL, UI/UX, Hadoop",5,Develop and optimize machine learning models.
+345,Android Developer,"Django, FastAPI, MongoDB, Angular, CI/CD, Flask",2,Develop and optimize machine learning models.
+346,Blockchain Developer,"React, GCP, Figma",0,Work with cross-functional teams to build high-quality software.
+347,QA Engineer,"Automation Testing, Kubernetes, PostgreSQL, AWS",6,Design and maintain cloud infrastructure.
+348,Security Analyst,"SQL, Android SDK, Spark, Kotlin",1,Work with cross-functional teams to build high-quality software.
+349,Blockchain Developer,"C++, PostgreSQL, Agile, MySQL, Sketch, AWS",7,Responsible for developing scalable applications.
+350,Data Scientist,"JIRA, Flask, Python",1,Work with cross-functional teams to build high-quality software.
+351,ML Engineer,"Java, Python, SQL",1,Design and maintain cloud infrastructure.
+352,AI Engineer,"UI/UX, Machine Learning, Docker",3,Design and maintain cloud infrastructure.
+353,ML Engineer,"TensorFlow, HTML, Figma, CI/CD, C#",1,Implement automated testing and deployment pipelines.
+354,Data Scientist,"Sketch, iOS SDK, Azure, Django, C#",0,Responsible for developing scalable applications.
+355,Data Engineer,"Agile, Sketch, Automation Testing, Blockchain, Java",3,Design and maintain cloud infrastructure.
+356,Backend Developer,"Agile, PostgreSQL, Selenium, Swift",0,Implement automated testing and deployment pipelines.
+357,AI Engineer,"Kubernetes, Django, CI/CD",3,Work with cross-functional teams to build high-quality software.
+358,Frontend Developer,"Azure, Android SDK, Agile, PostgreSQL, Python, Machine Learning",0,Participate in code reviews and improve system efficiency.
+359,Product Manager,"Kotlin, Figma, Vue, MySQL",0,Participate in code reviews and improve system efficiency.
+360,Frontend Developer,"Web3, TensorFlow, HTML, Sketch, Python, C#",3,Design and maintain cloud infrastructure.
+361,Blockchain Developer,"Figma, MySQL, Solidity, PyTorch",5,Responsible for developing scalable applications.
+362,Data Engineer,"Machine Learning, JIRA, C#, UI/UX, Kotlin, Airflow",0,Design and maintain cloud infrastructure.
+363,DevOps Engineer,"Angular, PostgreSQL, Solidity, Cybersecurity, Spark, GCP",3,Implement automated testing and deployment pipelines.
+364,Software Engineer,"C#, Node.js, Blockchain, Agile",1,Design and maintain cloud infrastructure.
+365,DevOps Engineer,"Node.js, JavaScript, MySQL, Django, Docker",4,Implement automated testing and deployment pipelines.
+366,Data Engineer,"React, Web3, Java",4,Responsible for developing scalable applications.
+367,Data Engineer,"C#, iOS SDK, AWS, SQL",6,Develop and optimize machine learning models.
+368,Security Analyst,"Node.js, iOS SDK, JavaScript, Angular, UI/UX",7,Develop and optimize machine learning models.
+369,Security Analyst,"Azure, Kotlin, Android SDK, Solidity, Docker",6,Work with cross-functional teams to build high-quality software.
+370,DevOps Engineer,"Spark, Hadoop, AWS, Vue, JavaScript, Agile",4,Participate in code reviews and improve system efficiency.
+371,Security Analyst,"Kotlin, Android SDK, FastAPI, Kafka, Python",4,Work with cross-functional teams to build high-quality software.
+372,Backend Developer,"AWS, Sketch, iOS SDK, Spark",5,Work with cross-functional teams to build high-quality software.
+373,Data Engineer,"TensorFlow, Machine Learning, Sketch, Blockchain, React",2,Implement automated testing and deployment pipelines.
+374,Android Developer,"Deep Learning, Spark, Android SDK, C++",4,Participate in code reviews and improve system efficiency.
+375,Backend Developer,"Spring, HTML, Python",1,Develop and optimize machine learning models.
+376,AI Engineer,"MySQL, CI/CD, Airflow, UI/UX, Cybersecurity, Figma",6,Develop and optimize machine learning models.
+377,QA Engineer,"FastAPI, Cybersecurity, Swift, C#",5,Develop and optimize machine learning models.
+378,Blockchain Developer,"PostgreSQL, Spring, Automation Testing, React, Kubernetes",1,Participate in code reviews and improve system efficiency.
+379,Blockchain Developer,"Sketch, SQL, GCP, Automation Testing, React, Solidity",4,Implement automated testing and deployment pipelines.
+380,iOS Developer,"JavaScript, Agile, CI/CD, Cybersecurity, Python",3,Participate in code reviews and improve system efficiency.
+381,DevOps Engineer,"Django, Agile, Figma, Spring, Flask",3,Develop and optimize machine learning models.
+382,Full Stack Developer,"C++, HTML, Solidity, Angular, MongoDB",1,Work with cross-functional teams to build high-quality software.
+383,Android Developer,"Kafka, SQL, Node.js, Automation Testing, AWS, PyTorch",3,Participate in code reviews and improve system efficiency.
+384,Android Developer,"PostgreSQL, iOS SDK, Hadoop, JIRA, TensorFlow, Flask",7,Design and maintain cloud infrastructure.
+385,Data Scientist,"Docker, Solidity, Android SDK",6,Design and maintain cloud infrastructure.
+386,QA Engineer,"Figma, Solidity, PyTorch, Kafka",1,Develop and optimize machine learning models.
+387,Android Developer,"Spark, Django, GCP, FastAPI",3,Work with cross-functional teams to build high-quality software.
+388,Data Scientist,"Docker, Kafka, Hadoop, CI/CD, TensorFlow, Kotlin",2,Work with cross-functional teams to build high-quality software.
+389,Product Manager,"Solidity, Kafka, Automation Testing, PostgreSQL, FastAPI",2,Participate in code reviews and improve system efficiency.
+390,Cloud Architect,"JIRA, Hadoop, Cybersecurity",2,Design and maintain cloud infrastructure.
+391,Cloud Architect,"Java, GCP, Flask",2,Develop and optimize machine learning models.
+392,Cloud Architect,"Python, HTML, Selenium, C#",6,Design and maintain cloud infrastructure.
+393,ML Engineer,"React, Vue, Flask, Android SDK, Airflow",6,Work with cross-functional teams to build high-quality software.
+394,QA Engineer,"Hadoop, Deep Learning, Kafka, MongoDB, Figma, Python",7,Work with cross-functional teams to build high-quality software.
+395,UI/UX Designer,"UI/UX, Automation Testing, Sketch, Deep Learning, MongoDB, GCP",3,Participate in code reviews and improve system efficiency.
+396,ML Engineer,"Go, Angular, Cybersecurity, JIRA, Android SDK, Blockchain",0,Develop and optimize machine learning models.
+397,Backend Developer,"Sketch, Airflow, CI/CD, SQL",1,Responsible for developing scalable applications.
+398,Software Engineer,"HTML, Kafka, Solidity",4,Develop and optimize machine learning models.
+399,UI/UX Designer,"CI/CD, GCP, C++, Spring",1,Responsible for developing scalable applications.
+400,DevOps Engineer,"Django, Spring, TensorFlow, Automation Testing",7,Work with cross-functional teams to build high-quality software.
+401,UI/UX Designer,"Python, Azure, C#, TensorFlow, Go, Flask",7,Work with cross-functional teams to build high-quality software.
+402,iOS Developer,"Django, Automation Testing, MySQL, PyTorch, HTML, React",5,Implement automated testing and deployment pipelines.
+403,Cloud Architect,"Web3, Python, Azure, Agile, C++, CSS",3,Develop and optimize machine learning models.
+404,iOS Developer,"MongoDB, Angular, Web3, JavaScript, Go, NLP",0,Work with cross-functional teams to build high-quality software.
+405,Android Developer,"PostgreSQL, Airflow, Spark",6,Work with cross-functional teams to build high-quality software.
+406,Full Stack Developer,"C++, Automation Testing, NLP, HTML, Cybersecurity, Airflow",7,Design and maintain cloud infrastructure.
+407,AI Engineer,"Android SDK, Figma, Vue",5,Work with cross-functional teams to build high-quality software.
+408,QA Engineer,"CSS, Web3, Solidity, C++, Kafka",1,Responsible for developing scalable applications.
+409,Security Analyst,"Sketch, Kafka, CI/CD",6,Participate in code reviews and improve system efficiency.
+410,Backend Developer,"Vue, Selenium, Kubernetes, Hadoop, AWS",5,Responsible for developing scalable applications.
+411,Full Stack Developer,"Swift, CSS, GCP, NLP, Airflow, JavaScript",4,Design and maintain cloud infrastructure.
+412,Blockchain Developer,"C#, Node.js, Kubernetes, Automation Testing, Blockchain",6,Responsible for developing scalable applications.
+413,Android Developer,"Spark, Node.js, C#, Docker, Go",5,Design and maintain cloud infrastructure.
+414,Backend Developer,"Node.js, HTML, Figma, iOS SDK, GCP",4,Implement automated testing and deployment pipelines.
+415,Data Scientist,"Kotlin, Django, Java, Deep Learning",4,Implement automated testing and deployment pipelines.
+416,Security Analyst,"Kotlin, Spark, MongoDB, PyTorch, NLP, Airflow",6,Design and maintain cloud infrastructure.
+417,Cloud Architect,"React, Cybersecurity, SQL, Selenium, Kafka, AWS",1,Participate in code reviews and improve system efficiency.
+418,Data Engineer,"Selenium, Deep Learning, MongoDB, CI/CD, AWS",4,Responsible for developing scalable applications.
+419,UI/UX Designer,"FastAPI, Node.js, C++",0,Participate in code reviews and improve system efficiency.
+420,AI Engineer,"Vue, C++, Kotlin, Web3, Figma, iOS SDK",5,Participate in code reviews and improve system efficiency.
+421,QA Engineer,"Selenium, Go, Machine Learning, C#, FastAPI",3,Design and maintain cloud infrastructure.
+422,Data Engineer,"Spark, Selenium, TensorFlow, Vue",0,Work with cross-functional teams to build high-quality software.
+423,Security Analyst,"Hadoop, JavaScript, Flask, Machine Learning, TensorFlow",1,Responsible for developing scalable applications.
+424,Product Manager,"Web3, Kubernetes, Agile, AWS, Django, Selenium",5,Responsible for developing scalable applications.
+425,Data Engineer,"React, PyTorch, Vue",6,Participate in code reviews and improve system efficiency.
+426,Backend Developer,"FastAPI, Go, CI/CD, Selenium, Solidity",6,Develop and optimize machine learning models.
+427,Cloud Architect,"Solidity, Machine Learning, Sketch, PostgreSQL, UI/UX, NLP",3,Work with cross-functional teams to build high-quality software.
+428,Data Scientist,"Automation Testing, Deep Learning, AWS, PostgreSQL",5,Participate in code reviews and improve system efficiency.
+429,Software Engineer,"Blockchain, Machine Learning, Solidity, Android SDK, TensorFlow",0,Design and maintain cloud infrastructure.
+430,AI Engineer,"iOS SDK, Java, Blockchain",3,Design and maintain cloud infrastructure.
+431,Backend Developer,"Spark, React, CI/CD, Blockchain, Figma, Python",3,Design and maintain cloud infrastructure.
+432,AI Engineer,"Android SDK, JavaScript, MongoDB, Figma",2,Participate in code reviews and improve system efficiency.
+433,Blockchain Developer,"Kotlin, SQL, Go, C++, Sketch",6,Develop and optimize machine learning models.
+434,Blockchain Developer,"Deep Learning, MySQL, Selenium, Kotlin, HTML, C++",4,Develop and optimize machine learning models.
+435,Product Manager,"UI/UX, Python, PostgreSQL, HTML, CI/CD",5,Develop and optimize machine learning models.
+436,AI Engineer,"Hadoop, Django, MongoDB, Vue, UI/UX, Android SDK",2,Participate in code reviews and improve system efficiency.
+437,iOS Developer,"Spark, Cybersecurity, UI/UX, C#, NLP",4,Develop and optimize machine learning models.
+438,Cloud Architect,"Deep Learning, Swift, C++, TensorFlow",4,Design and maintain cloud infrastructure.
+439,Android Developer,"Python, Node.js, MySQL",7,Implement automated testing and deployment pipelines.
+440,iOS Developer,"Automation Testing, C++, Spark, Spring, Docker",0,Participate in code reviews and improve system efficiency.
+441,Cloud Architect,"Web3, Machine Learning, Selenium",4,Responsible for developing scalable applications.
+442,Full Stack Developer,"TensorFlow, Web3, Angular, Machine Learning, Spring, Figma",7,Work with cross-functional teams to build high-quality software.
+443,Android Developer,"PostgreSQL, Web3, GCP, Airflow, Solidity",1,Participate in code reviews and improve system efficiency.
+444,iOS Developer,"Deep Learning, React, Swift, Android SDK, Agile, C#",7,Develop and optimize machine learning models.
+445,Software Engineer,"Kafka, AWS, Node.js, Angular",4,Design and maintain cloud infrastructure.
+446,Full Stack Developer,"React, Kubernetes, Hadoop",4,Participate in code reviews and improve system efficiency.
+447,ML Engineer,"CI/CD, Django, FastAPI, iOS SDK, AWS",3,Implement automated testing and deployment pipelines.
+448,Cloud Architect,"Docker, UI/UX, Flask, SQL, Agile",6,Work with cross-functional teams to build high-quality software.
+449,Software Engineer,"Cybersecurity, Angular, Automation Testing, Django, React, Android SDK",3,Develop and optimize machine learning models.
+450,DevOps Engineer,"Deep Learning, Selenium, PyTorch, HTML",7,Participate in code reviews and improve system efficiency.
+451,Full Stack Developer,"Kubernetes, JIRA, Spring, MySQL, C#, Sketch",5,Participate in code reviews and improve system efficiency.
+452,Blockchain Developer,"C++, TensorFlow, Go, Selenium, Java, React",5,Responsible for developing scalable applications.
+453,Data Engineer,"Android SDK, UI/UX, Kubernetes",3,Work with cross-functional teams to build high-quality software.
+454,Product Manager,"Selenium, SQL, Automation Testing",5,Participate in code reviews and improve system efficiency.
+455,UI/UX Designer,"C#, Django, Go, Agile, Solidity",7,Implement automated testing and deployment pipelines.
+456,Data Engineer,"React, PyTorch, Kotlin, Agile, MongoDB, Azure",5,Develop and optimize machine learning models.
+457,Backend Developer,"Spring, Docker, PostgreSQL, HTML, CI/CD",0,Responsible for developing scalable applications.
+458,Software Engineer,"PostgreSQL, FastAPI, Android SDK, Kotlin",2,Develop and optimize machine learning models.
+459,iOS Developer,"AWS, CSS, HTML, Docker",4,Participate in code reviews and improve system efficiency.
+460,Software Engineer,"AWS, Go, Blockchain, Hadoop, Figma",5,Implement automated testing and deployment pipelines.
+461,AI Engineer,"Android SDK, Kubernetes, GCP, Python, MySQL, Spring",7,Implement automated testing and deployment pipelines.
+462,iOS Developer,"Angular, JIRA, iOS SDK, CI/CD",5,Design and maintain cloud infrastructure.
+463,Product Manager,"Automation Testing, Cybersecurity, Swift, React, Python, JavaScript",7,Implement automated testing and deployment pipelines.
+464,Product Manager,"AWS, Sketch, MongoDB",5,Work with cross-functional teams to build high-quality software.
+465,QA Engineer,"Airflow, SQL, Java, Selenium",2,Participate in code reviews and improve system efficiency.
+466,Product Manager,"Kubernetes, GCP, Web3, Blockchain, TensorFlow, C#",1,Design and maintain cloud infrastructure.
+467,Cloud Architect,"Java, SQL, Automation Testing, Web3",3,Design and maintain cloud infrastructure.
+468,Software Engineer,"PyTorch, Kafka, TensorFlow, Java, Node.js",2,Participate in code reviews and improve system efficiency.
+469,Security Analyst,"Cybersecurity, Django, NLP, PyTorch, Agile, Kubernetes",3,Implement automated testing and deployment pipelines.
+470,Full Stack Developer,"JavaScript, Spring, PostgreSQL, Kotlin",1,Work with cross-functional teams to build high-quality software.
+471,Frontend Developer,"C++, SQL, Kotlin",5,Design and maintain cloud infrastructure.
+472,AI Engineer,"C++, C#, Node.js, Android SDK, NLP, Docker",3,Responsible for developing scalable applications.
+473,Blockchain Developer,"JavaScript, Hadoop, Node.js, Angular, FastAPI, iOS SDK",7,Work with cross-functional teams to build high-quality software.
+474,Software Engineer,"Azure, FastAPI, C++, Web3, React, Spark",5,Design and maintain cloud infrastructure.
+475,Blockchain Developer,"Automation Testing, Swift, Figma, Web3, CI/CD, MySQL",3,Participate in code reviews and improve system efficiency.
+476,Backend Developer,"Hadoop, Solidity, Vue",1,Work with cross-functional teams to build high-quality software.
+477,Security Analyst,"FastAPI, CSS, Azure",1,Develop and optimize machine learning models.
+478,AI Engineer,"Swift, Spring, Airflow, UI/UX",7,Participate in code reviews and improve system efficiency.
+479,DevOps Engineer,"PyTorch, MySQL, C#, Kubernetes",7,Develop and optimize machine learning models.
+480,Frontend Developer,"HTML, Python, Kotlin, Angular, Android SDK, Figma",1,Design and maintain cloud infrastructure.
+481,ML Engineer,"JavaScript, React, MySQL",2,Responsible for developing scalable applications.
+482,Product Manager,"UI/UX, Java, Sketch",5,Develop and optimize machine learning models.
+483,Product Manager,"SQL, Kubernetes, Docker, Solidity",5,Develop and optimize machine learning models.
+484,Security Analyst,"Deep Learning, Machine Learning, Automation Testing, Django, HTML",4,Participate in code reviews and improve system efficiency.
+485,Android Developer,"JavaScript, GCP, MySQL",5,Responsible for developing scalable applications.
+486,QA Engineer,"iOS SDK, Java, Hadoop, Solidity",7,Design and maintain cloud infrastructure.
+487,AI Engineer,"Node.js, C++, Spring, CSS, Angular",4,Work with cross-functional teams to build high-quality software.
+488,Data Engineer,"Python, Machine Learning, JIRA, MySQL",4,Work with cross-functional teams to build high-quality software.
+489,QA Engineer,"Solidity, Vue, JIRA, iOS SDK",0,Design and maintain cloud infrastructure.
+490,Security Analyst,"Airflow, Flask, UI/UX",3,Develop and optimize machine learning models.
+491,Backend Developer,"TensorFlow, Solidity, Kafka",6,Design and maintain cloud infrastructure.
+492,UI/UX Designer,"Swift, React, Android SDK, PostgreSQL, Python, C++",6,Design and maintain cloud infrastructure.
+493,ML Engineer,"UI/UX, iOS SDK, JIRA",0,Develop and optimize machine learning models.
+494,Security Analyst,"Blockchain, Angular, Azure, Android SDK, C#",4,Develop and optimize machine learning models.
+495,Cloud Architect,"Django, PostgreSQL, Spark, Hadoop, Kotlin",5,Develop and optimize machine learning models.
+496,Data Scientist,"GCP, TensorFlow, Node.js, Flask",4,Design and maintain cloud infrastructure.
+497,Blockchain Developer,"Agile, Sketch, MySQL, Go, Django",6,Develop and optimize machine learning models.
+498,Android Developer,"Agile, Flask, HTML, Kubernetes, Android SDK",1,Implement automated testing and deployment pipelines.
+499,QA Engineer,"SQL, Python, NLP",5,Responsible for developing scalable applications.
+500,Frontend Developer,"Spring, Airflow, C++, Hadoop",4,Implement automated testing and deployment pipelines.
+501,Cloud Architect,"Azure, Cybersecurity, MongoDB, Deep Learning, GCP, JIRA",1,Responsible for developing scalable applications.
+502,Data Engineer,"PyTorch, Deep Learning, UI/UX",1,Responsible for developing scalable applications.
+503,UI/UX Designer,"Solidity, Go, Python",4,Participate in code reviews and improve system efficiency.
+504,Frontend Developer,"Kotlin, Kubernetes, Azure",6,Design and maintain cloud infrastructure.
+505,Security Analyst,"Web3, React, C++, PyTorch, PostgreSQL",2,Develop and optimize machine learning models.
+506,Android Developer,"Cybersecurity, C++, Agile",6,Responsible for developing scalable applications.
+507,Product Manager,"Sketch, Web3, Node.js, Kafka, Azure, Spark",3,Participate in code reviews and improve system efficiency.
+508,Backend Developer,"Cybersecurity, Airflow, Hadoop",1,Participate in code reviews and improve system efficiency.
+509,Data Scientist,"TensorFlow, Vue, AWS, Cybersecurity",5,Develop and optimize machine learning models.
+510,Full Stack Developer,"Airflow, Azure, Spark, FastAPI, Sketch, MongoDB",3,Work with cross-functional teams to build high-quality software.
+511,AI Engineer,"Go, SQL, NLP",6,Responsible for developing scalable applications.
+512,Blockchain Developer,"Swift, PyTorch, Docker, Flask, JavaScript",7,Work with cross-functional teams to build high-quality software.
+513,Product Manager,"Go, Vue, Python",6,Work with cross-functional teams to build high-quality software.
+514,Software Engineer,"Docker, Agile, Solidity, iOS SDK, Kotlin, JavaScript",2,Implement automated testing and deployment pipelines.
+515,QA Engineer,"Node.js, Python, C#, Blockchain, Sketch, UI/UX",5,Work with cross-functional teams to build high-quality software.
+516,Cloud Architect,"Airflow, CSS, TensorFlow, Deep Learning",3,Work with cross-functional teams to build high-quality software.
+517,iOS Developer,"PostgreSQL, Solidity, HTML, GCP",7,Design and maintain cloud infrastructure.
+518,ML Engineer,"JIRA, Kotlin, Go, MySQL, Spring",0,Develop and optimize machine learning models.
+519,Blockchain Developer,"Figma, Kubernetes, TensorFlow, Sketch, Azure",4,Responsible for developing scalable applications.
+520,Product Manager,"Web3, C#, NLP, PyTorch, React, JavaScript",3,Work with cross-functional teams to build high-quality software.
+521,Data Scientist,"MongoDB, HTML, PostgreSQL, Machine Learning, JavaScript",3,Work with cross-functional teams to build high-quality software.
+522,Software Engineer,"MongoDB, Web3, Kotlin",2,Responsible for developing scalable applications.
+523,Data Scientist,"UI/UX, Kafka, Solidity, MySQL",7,Participate in code reviews and improve system efficiency.
+524,AI Engineer,"Java, Web3, Deep Learning, MongoDB",6,Develop and optimize machine learning models.
+525,Data Scientist,"Node.js, SQL, MongoDB, Hadoop, Kafka, Azure",1,Develop and optimize machine learning models.
+526,Data Scientist,"iOS SDK, Android SDK, JIRA",3,Work with cross-functional teams to build high-quality software.
+527,AI Engineer,"Django, Machine Learning, HTML, SQL",7,Implement automated testing and deployment pipelines.
+528,Software Engineer,"Sketch, Spring, Airflow, React",2,Design and maintain cloud infrastructure.
+529,Full Stack Developer,"Spark, MySQL, TensorFlow, Docker",6,Work with cross-functional teams to build high-quality software.
+530,AI Engineer,"Sketch, Solidity, Selenium, Cybersecurity, Automation Testing",5,Participate in code reviews and improve system efficiency.
+531,Software Engineer,"Automation Testing, Figma, Solidity, Airflow",7,Participate in code reviews and improve system efficiency.
+532,iOS Developer,"Hadoop, Solidity, JavaScript, Swift",3,Develop and optimize machine learning models.
+533,ML Engineer,"C++, Vue, MongoDB, Hadoop",1,Responsible for developing scalable applications.
+534,ML Engineer,"Vue, Angular, PyTorch",2,Implement automated testing and deployment pipelines.
+535,AI Engineer,"Node.js, Django, PostgreSQL, Machine Learning",4,Responsible for developing scalable applications.
+536,Backend Developer,"React, Machine Learning, Spark, PyTorch, CI/CD, TensorFlow",2,Design and maintain cloud infrastructure.
+537,Data Scientist,"Swift, PostgreSQL, HTML",6,Work with cross-functional teams to build high-quality software.
+538,Data Engineer,"Solidity, C#, GCP, Kafka",6,Develop and optimize machine learning models.
+539,ML Engineer,"Angular, Android SDK, SQL, FastAPI",0,Responsible for developing scalable applications.
+540,Data Engineer,"Hadoop, MySQL, Kotlin, Deep Learning, JavaScript",2,Work with cross-functional teams to build high-quality software.
+541,Frontend Developer,"SQL, Spark, Hadoop",3,Responsible for developing scalable applications.
+542,Data Scientist,"HTML, NLP, Airflow, iOS SDK",0,Design and maintain cloud infrastructure.
+543,Backend Developer,"FastAPI, Django, C++, Swift, Machine Learning",7,Work with cross-functional teams to build high-quality software.
+544,DevOps Engineer,"Deep Learning, PostgreSQL, Node.js, Kafka, JIRA",2,Design and maintain cloud infrastructure.
+545,Product Manager,"Vue, Web3, AWS",3,Work with cross-functional teams to build high-quality software.
+546,iOS Developer,"Agile, Deep Learning, NLP",2,Implement automated testing and deployment pipelines.
+547,Backend Developer,"Deep Learning, JavaScript, HTML, Django, Go, Selenium",5,Develop and optimize machine learning models.
+548,Data Engineer,"Selenium, CI/CD, Figma",7,Design and maintain cloud infrastructure.
+549,ML Engineer,"Azure, Cybersecurity, C++, Swift",3,Design and maintain cloud infrastructure.
+550,UI/UX Designer,"Spring, Machine Learning, Vue, Automation Testing, FastAPI, Kafka",4,Design and maintain cloud infrastructure.
+551,Cloud Architect,"Flask, AWS, Java, Sketch, Vue, Machine Learning",6,Work with cross-functional teams to build high-quality software.
+552,AI Engineer,"Figma, Android SDK, Spring, PyTorch, Django",3,Participate in code reviews and improve system efficiency.
+553,Cloud Architect,"Blockchain, JIRA, Web3, Hadoop, Selenium",6,Work with cross-functional teams to build high-quality software.
+554,Cloud Architect,"Figma, CSS, GCP, Node.js, Kubernetes",7,Develop and optimize machine learning models.
+555,Android Developer,"Sketch, Kubernetes, Hadoop, GCP, Web3, UI/UX",7,Responsible for developing scalable applications.
+556,QA Engineer,"FastAPI, Machine Learning, AWS",2,Develop and optimize machine learning models.
+557,DevOps Engineer,"Selenium, MongoDB, AWS, Spring, MySQL, Figma",7,Responsible for developing scalable applications.
+558,Software Engineer,"Machine Learning, JIRA, GCP, Go, Python, Figma",5,Implement automated testing and deployment pipelines.
+559,Android Developer,"Java, TensorFlow, GCP, PostgreSQL",4,Responsible for developing scalable applications.
+560,Backend Developer,"Airflow, JIRA, C#, FastAPI",0,Design and maintain cloud infrastructure.
+561,QA Engineer,"Docker, MongoDB, Android SDK, MySQL",1,Develop and optimize machine learning models.
+562,Frontend Developer,"Java, JIRA, Figma, Agile",7,Responsible for developing scalable applications.
+563,Blockchain Developer,"Kafka, Solidity, UI/UX, C#, Hadoop, Kubernetes",7,Design and maintain cloud infrastructure.
+564,iOS Developer,"C#, Deep Learning, FastAPI, Selenium, Automation Testing, HTML",7,Responsible for developing scalable applications.
+565,Android Developer,"Hadoop, JIRA, Cybersecurity",3,Work with cross-functional teams to build high-quality software.
+566,Full Stack Developer,"React, Java, Angular, PostgreSQL, CI/CD",5,Work with cross-functional teams to build high-quality software.
+567,Blockchain Developer,"Kotlin, MySQL, Blockchain, Java",2,Responsible for developing scalable applications.
+568,Software Engineer,"Kafka, UI/UX, C#, Go",0,Design and maintain cloud infrastructure.
+569,Android Developer,"Azure, Agile, Figma, Cybersecurity",3,Implement automated testing and deployment pipelines.
+570,Data Scientist,"C++, TensorFlow, C#",0,Participate in code reviews and improve system efficiency.
+571,Data Engineer,"Node.js, Spark, UI/UX, HTML",3,Work with cross-functional teams to build high-quality software.
+572,iOS Developer,"TensorFlow, Azure, Airflow, iOS SDK",3,Design and maintain cloud infrastructure.
+573,DevOps Engineer,"Spark, TensorFlow, Java, Azure, Web3, SQL",1,Develop and optimize machine learning models.
+574,Blockchain Developer,"Figma, FastAPI, Sketch, Spark",2,Work with cross-functional teams to build high-quality software.
+575,iOS Developer,"CSS, Node.js, JIRA, C#",5,Develop and optimize machine learning models.
+576,DevOps Engineer,"Spring, Solidity, Azure, FastAPI, C++",6,Responsible for developing scalable applications.
+577,Data Scientist,"C#, Django, CI/CD, Kafka",4,Responsible for developing scalable applications.
+578,AI Engineer,"C++, FastAPI, MongoDB, Hadoop",4,Work with cross-functional teams to build high-quality software.
+579,Security Analyst,"MongoDB, Sketch, iOS SDK",0,Develop and optimize machine learning models.
+580,Security Analyst,"JavaScript, Automation Testing, PostgreSQL, Django",5,Work with cross-functional teams to build high-quality software.
+581,Security Analyst,"Django, React, SQL",1,Implement automated testing and deployment pipelines.
+582,Data Scientist,"Go, Vue, Hadoop",7,Responsible for developing scalable applications.
+583,Software Engineer,"Kubernetes, PyTorch, C++, Java, Django",7,Work with cross-functional teams to build high-quality software.
+584,UI/UX Designer,"iOS SDK, Spring, JIRA, Vue",7,Participate in code reviews and improve system efficiency.
+585,Software Engineer,"Python, Flask, UI/UX",0,Responsible for developing scalable applications.
+586,Blockchain Developer,"Machine Learning, FastAPI, CSS, Angular, Spark, Python",7,Participate in code reviews and improve system efficiency.
+587,Product Manager,"Docker, Deep Learning, TensorFlow, FastAPI",0,Responsible for developing scalable applications.
+588,Backend Developer,"AWS, SQL, Azure, Go",7,Work with cross-functional teams to build high-quality software.
+589,Frontend Developer,"FastAPI, SQL, C#, UI/UX",6,Implement automated testing and deployment pipelines.
+590,Frontend Developer,"Python, Kubernetes, C++, Docker",3,Participate in code reviews and improve system efficiency.
+591,Cloud Architect,"Cybersecurity, C#, Solidity, Android SDK",4,Work with cross-functional teams to build high-quality software.
+592,Frontend Developer,"Figma, C++, Kotlin",5,Participate in code reviews and improve system efficiency.
+593,Security Analyst,"MySQL, FastAPI, Azure, Hadoop",3,Develop and optimize machine learning models.
+594,Blockchain Developer,"NLP, Flask, CI/CD",6,Participate in code reviews and improve system efficiency.
+595,Backend Developer,"C#, GCP, Kubernetes, Android SDK, PostgreSQL",0,Participate in code reviews and improve system efficiency.
+596,UI/UX Designer,"NLP, Deep Learning, GCP, FastAPI, SQL, Kotlin",7,Design and maintain cloud infrastructure.
+597,QA Engineer,"HTML, Automation Testing, Java, PostgreSQL, Airflow, SQL",5,Responsible for developing scalable applications.
+598,Product Manager,"AWS, Vue, Airflow, Solidity, MongoDB, Hadoop",7,Responsible for developing scalable applications.
+599,Backend Developer,"Swift, Spring, Spark, PyTorch",1,Responsible for developing scalable applications.
+600,iOS Developer,"Kotlin, Spark, HTML, Machine Learning",4,Work with cross-functional teams to build high-quality software.
+601,Full Stack Developer,"Deep Learning, CSS, Python, Kotlin",6,Work with cross-functional teams to build high-quality software.
+602,Frontend Developer,"Flask, Deep Learning, UI/UX, iOS SDK, React, MongoDB",4,Participate in code reviews and improve system efficiency.
+603,Cloud Architect,"Figma, JavaScript, Python",2,Work with cross-functional teams to build high-quality software.
+604,Data Engineer,"Vue, Go, Node.js, FastAPI",0,Design and maintain cloud infrastructure.
+605,Data Scientist,"Node.js, Kotlin, CSS, Solidity, PostgreSQL",6,Responsible for developing scalable applications.
+606,UI/UX Designer,"AWS, JavaScript, Angular",0,Work with cross-functional teams to build high-quality software.
+607,Blockchain Developer,"CSS, UI/UX, Spark, Python",0,Design and maintain cloud infrastructure.
+608,Cloud Architect,"Vue, Cybersecurity, AWS, Figma, Azure",6,Participate in code reviews and improve system efficiency.
+609,QA Engineer,"Go, NLP, TensorFlow",2,Design and maintain cloud infrastructure.
+610,Full Stack Developer,"React, Kotlin, JIRA, Vue",0,Develop and optimize machine learning models.
+611,Cloud Architect,"NLP, Angular, FastAPI, AWS, Spark, JavaScript",4,Participate in code reviews and improve system efficiency.
+612,QA Engineer,"Spring, NLP, TensorFlow, MongoDB, CSS, Figma",0,Responsible for developing scalable applications.
+613,Android Developer,"Docker, Flask, Go, NLP",0,Develop and optimize machine learning models.
+614,Cloud Architect,"Swift, Docker, NLP, Java",1,Work with cross-functional teams to build high-quality software.
+615,Data Engineer,"PostgreSQL, Web3, Selenium, CSS",6,Implement automated testing and deployment pipelines.
+616,Data Engineer,"Web3, Docker, CI/CD",6,Design and maintain cloud infrastructure.
+617,Software Engineer,"CI/CD, Vue, FastAPI, CSS, Kafka, Solidity",7,Participate in code reviews and improve system efficiency.
+618,ML Engineer,"Hadoop, MySQL, Cybersecurity",4,Design and maintain cloud infrastructure.
+619,QA Engineer,"Cybersecurity, C++, Swift",3,Participate in code reviews and improve system efficiency.
+620,Cloud Architect,"Machine Learning, Kafka, Spring, MySQL",7,Work with cross-functional teams to build high-quality software.
+621,DevOps Engineer,"Machine Learning, Docker, GCP, Swift, C++, MySQL",4,Responsible for developing scalable applications.
+622,Blockchain Developer,"TensorFlow, Swift, MySQL, Sketch, Django",4,Participate in code reviews and improve system efficiency.
+623,Product Manager,"iOS SDK, Azure, MongoDB, Android SDK, Hadoop",5,Design and maintain cloud infrastructure.
+624,AI Engineer,"PostgreSQL, Django, GCP",5,Participate in code reviews and improve system efficiency.
+625,Product Manager,"SQL, Azure, CSS",3,Develop and optimize machine learning models.
+626,Blockchain Developer,"Blockchain, Web3, Airflow, CI/CD, Java, CSS",4,Work with cross-functional teams to build high-quality software.
+627,Software Engineer,"Solidity, Azure, Kotlin, Angular",6,Work with cross-functional teams to build high-quality software.
+628,DevOps Engineer,"AWS, Flask, Hadoop",4,Responsible for developing scalable applications.
+629,Full Stack Developer,"Android SDK, Blockchain, JIRA, Go",7,Participate in code reviews and improve system efficiency.
+630,iOS Developer,"Java, React, Blockchain, MySQL, Cybersecurity, Azure",6,Work with cross-functional teams to build high-quality software.
+631,iOS Developer,"iOS SDK, SQL, FastAPI, Java, Agile, CSS",2,Responsible for developing scalable applications.
+632,Android Developer,"Agile, Sketch, HTML, Kafka, Web3",0,Design and maintain cloud infrastructure.
+633,iOS Developer,"Swift, NLP, TensorFlow, C++, Spring, Hadoop",3,Design and maintain cloud infrastructure.
+634,ML Engineer,"Node.js, Spark, Kafka",0,Responsible for developing scalable applications.
+635,Cloud Architect,"Agile, Machine Learning, Azure",4,Work with cross-functional teams to build high-quality software.
+636,Security Analyst,"Cybersecurity, Blockchain, Spring",3,Work with cross-functional teams to build high-quality software.
+637,AI Engineer,"React, Python, PyTorch, Machine Learning",1,Work with cross-functional teams to build high-quality software.
+638,QA Engineer,"Flask, Spark, PyTorch, Vue, TensorFlow",2,Participate in code reviews and improve system efficiency.
+639,AI Engineer,"iOS SDK, Azure, PostgreSQL, Cybersecurity",4,Design and maintain cloud infrastructure.
+640,Product Manager,"Sketch, Machine Learning, Kotlin, Spark, TensorFlow",3,Implement automated testing and deployment pipelines.
+641,Data Scientist,"JavaScript, Web3, UI/UX, MongoDB",0,Work with cross-functional teams to build high-quality software.
+642,Product Manager,"GCP, Kubernetes, Hadoop, Java",6,Develop and optimize machine learning models.
+643,Product Manager,"Airflow, MySQL, Machine Learning, Hadoop, Kotlin, CI/CD",0,Participate in code reviews and improve system efficiency.
+644,Software Engineer,"Cybersecurity, Automation Testing, Angular, JIRA, Python",5,Implement automated testing and deployment pipelines.
+645,Full Stack Developer,"Selenium, Agile, Hadoop, PostgreSQL, Kubernetes",7,Work with cross-functional teams to build high-quality software.
+646,iOS Developer,"iOS SDK, Docker, AWS, C++, Java, Kubernetes",2,Develop and optimize machine learning models.
+647,Security Analyst,"Selenium, HTML, Hadoop, Kubernetes, SQL, NLP",4,Responsible for developing scalable applications.
+648,Security Analyst,"Solidity, Spring, HTML, AWS",1,Responsible for developing scalable applications.
+649,DevOps Engineer,"Angular, Hadoop, TensorFlow, Kafka, FastAPI",1,Implement automated testing and deployment pipelines.
+650,AI Engineer,"SQL, Spring, Figma, Python, Kotlin",5,Develop and optimize machine learning models.
+651,Full Stack Developer,"Java, iOS SDK, NLP, Python, Node.js",5,Develop and optimize machine learning models.
+652,Full Stack Developer,"Machine Learning, Java, Agile, C++",4,Participate in code reviews and improve system efficiency.
+653,iOS Developer,"PostgreSQL, Python, Automation Testing, Azure, Kafka",6,Design and maintain cloud infrastructure.
+654,Data Scientist,"Spring, Kafka, Azure, Automation Testing",1,Develop and optimize machine learning models.
+655,DevOps Engineer,"Web3, Deep Learning, Kubernetes, MongoDB, C#",5,Implement automated testing and deployment pipelines.
+656,Cloud Architect,"TensorFlow, PostgreSQL, AWS, Docker",1,Responsible for developing scalable applications.
+657,iOS Developer,"Spark, Docker, Figma",0,Implement automated testing and deployment pipelines.
+658,iOS Developer,"AWS, FastAPI, Java, UI/UX, PostgreSQL",5,Develop and optimize machine learning models.
+659,AI Engineer,"Selenium, Cybersecurity, TensorFlow, Vue",2,Work with cross-functional teams to build high-quality software.
+660,UI/UX Designer,"NLP, Agile, Vue, C#",3,Implement automated testing and deployment pipelines.
+661,Product Manager,"Kafka, JIRA, Figma, Hadoop, Azure, FastAPI",4,Implement automated testing and deployment pipelines.
+662,Full Stack Developer,"Flask, Angular, Hadoop",0,Implement automated testing and deployment pipelines.
+663,ML Engineer,"HTML, Kafka, Flask, Kotlin",5,Design and maintain cloud infrastructure.
+664,iOS Developer,"Spark, Automation Testing, Azure, Deep Learning, Kafka, Airflow",1,Design and maintain cloud infrastructure.
+665,Blockchain Developer,"Spark, Django, Kafka",6,Design and maintain cloud infrastructure.
+666,Product Manager,"Spring, Docker, UI/UX, Selenium, FastAPI",4,Design and maintain cloud infrastructure.
+667,Blockchain Developer,"GCP, Vue, Kotlin, Cybersecurity, JavaScript",4,Implement automated testing and deployment pipelines.
+668,Android Developer,"React, Figma, Sketch, Go, Spring, Blockchain",2,Participate in code reviews and improve system efficiency.
+669,Full Stack Developer,"Kotlin, Solidity, C++, Angular",4,Implement automated testing and deployment pipelines.
+670,Android Developer,"CSS, Spring, Node.js, TensorFlow, NLP",6,Participate in code reviews and improve system efficiency.
+671,Software Engineer,"Blockchain, AWS, Spring, Azure",0,Implement automated testing and deployment pipelines.
+672,Frontend Developer,"NLP, PyTorch, Kafka, C++, JavaScript",0,Work with cross-functional teams to build high-quality software.
+673,Security Analyst,"SQL, Kubernetes, Vue",7,Work with cross-functional teams to build high-quality software.
+674,Security Analyst,"Python, Android SDK, Flask, iOS SDK",1,Develop and optimize machine learning models.
+675,Blockchain Developer,"Kubernetes, Docker, C#, C++, MySQL, Selenium",7,Implement automated testing and deployment pipelines.
+676,Full Stack Developer,"Android SDK, AWS, JavaScript",5,Implement automated testing and deployment pipelines.
+677,ML Engineer,"Automation Testing, Kafka, Swift",3,Develop and optimize machine learning models.
+678,Security Analyst,"Flask, PyTorch, Automation Testing, MongoDB, Spark",6,Design and maintain cloud infrastructure.
+679,DevOps Engineer,"FastAPI, C++, Azure",5,Responsible for developing scalable applications.
+680,Cloud Architect,"Kafka, Web3, TensorFlow, React, Python, Automation Testing",2,Develop and optimize machine learning models.
+681,QA Engineer,"Web3, Spark, iOS SDK, Azure, Spring, Kubernetes",4,Participate in code reviews and improve system efficiency.
+682,UI/UX Designer,"Flask, Solidity, HTML, Spark",7,Responsible for developing scalable applications.
+683,UI/UX Designer,"React, C#, Spring, Machine Learning, MongoDB",2,Implement automated testing and deployment pipelines.
+684,UI/UX Designer,"Django, Sketch, TensorFlow, UI/UX",6,Responsible for developing scalable applications.
+685,Backend Developer,"Cybersecurity, PyTorch, GCP, Azure, JIRA",6,Implement automated testing and deployment pipelines.
+686,Android Developer,"Go, Swift, Vue, TensorFlow, Web3, AWS",2,Work with cross-functional teams to build high-quality software.
+687,Data Scientist,"Node.js, JIRA, CSS, TensorFlow, Sketch, Python",5,Develop and optimize machine learning models.
+688,Cloud Architect,"PostgreSQL, Django, JIRA, Java, CI/CD",1,Work with cross-functional teams to build high-quality software.
+689,DevOps Engineer,"JIRA, TensorFlow, C#, JavaScript",4,Implement automated testing and deployment pipelines.
+690,QA Engineer,"Go, Airflow, Automation Testing, MongoDB",7,Implement automated testing and deployment pipelines.
+691,Backend Developer,"AWS, React, Flask, Node.js, Deep Learning, Azure",3,Participate in code reviews and improve system efficiency.
+692,DevOps Engineer,"MongoDB, SQL, Kafka, JavaScript, Go, Hadoop",0,Work with cross-functional teams to build high-quality software.
+693,UI/UX Designer,"Flask, GCP, AWS",6,Develop and optimize machine learning models.
+694,Data Engineer,"C++, Agile, FastAPI, Swift, Go, Python",0,Responsible for developing scalable applications.
+695,Data Engineer,"Azure, Flask, HTML",1,Develop and optimize machine learning models.
+696,Full Stack Developer,"Kafka, Kubernetes, Solidity, Kotlin, MySQL, CSS",1,Design and maintain cloud infrastructure.
+697,Cloud Architect,"FastAPI, Go, Vue, SQL",7,Work with cross-functional teams to build high-quality software.
+698,Android Developer,"CI/CD, C++, Hadoop, JIRA, HTML, React",4,Develop and optimize machine learning models.
+699,iOS Developer,"Web3, MySQL, GCP",0,Design and maintain cloud infrastructure.
+700,QA Engineer,"Go, Figma, Web3",7,Design and maintain cloud infrastructure.
+701,Security Analyst,"Node.js, iOS SDK, Solidity, Python, Spark, Spring",6,Responsible for developing scalable applications.
+702,UI/UX Designer,"NLP, FastAPI, Android SDK",5,Responsible for developing scalable applications.
+703,ML Engineer,"Cybersecurity, Kotlin, Web3, Angular, Django",2,Implement automated testing and deployment pipelines.
+704,AI Engineer,"Android SDK, Go, C#",4,Design and maintain cloud infrastructure.
+705,Data Engineer,"Machine Learning, C#, PyTorch, PostgreSQL, JavaScript, Azure",4,Implement automated testing and deployment pipelines.
+706,Security Analyst,"Kotlin, JavaScript, Go, PostgreSQL",7,Participate in code reviews and improve system efficiency.
+707,Android Developer,"Agile, Angular, HTML, Web3, JavaScript",0,Implement automated testing and deployment pipelines.
+708,AI Engineer,"Node.js, CSS, FastAPI, Kotlin",1,Participate in code reviews and improve system efficiency.
+709,Backend Developer,"Agile, React, MongoDB, PostgreSQL",6,Implement automated testing and deployment pipelines.
+710,Frontend Developer,"PostgreSQL, FastAPI, Go, Kubernetes",3,Work with cross-functional teams to build high-quality software.
+711,DevOps Engineer,"MySQL, CI/CD, Figma, iOS SDK",0,Participate in code reviews and improve system efficiency.
+712,DevOps Engineer,"Kotlin, CSS, Python, Angular",0,Design and maintain cloud infrastructure.
+713,Software Engineer,"HTML, Node.js, SQL, React",7,Design and maintain cloud infrastructure.
+714,Software Engineer,"CI/CD, Figma, Docker",4,Design and maintain cloud infrastructure.
+715,Security Analyst,"GCP, Cybersecurity, TensorFlow",1,Develop and optimize machine learning models.
+716,Product Manager,"Python, FastAPI, Hadoop",3,Work with cross-functional teams to build high-quality software.
+717,iOS Developer,"C#, JIRA, CI/CD, PyTorch, Solidity",4,Work with cross-functional teams to build high-quality software.
+718,QA Engineer,"AWS, GCP, Java, UI/UX",3,Implement automated testing and deployment pipelines.
+719,ML Engineer,"HTML, Docker, CSS, Vue, Spark, NLP",7,Develop and optimize machine learning models.
+720,ML Engineer,"Blockchain, Cybersecurity, CSS, Flask, NLP",5,Develop and optimize machine learning models.
+721,Product Manager,"TensorFlow, Agile, C#",6,Responsible for developing scalable applications.
+722,iOS Developer,"Azure, Blockchain, Node.js, Spring",0,Work with cross-functional teams to build high-quality software.
+723,Frontend Developer,"SQL, AWS, Agile, Angular, Machine Learning, MongoDB",3,Participate in code reviews and improve system efficiency.
+724,Software Engineer,"iOS SDK, Go, Swift, JIRA",1,Implement automated testing and deployment pipelines.
+725,Android Developer,"Flask, iOS SDK, CSS, SQL, HTML",7,Design and maintain cloud infrastructure.
+726,Product Manager,"Kubernetes, iOS SDK, SQL",6,Responsible for developing scalable applications.
+727,ML Engineer,"C#, Node.js, Angular, Agile, Deep Learning",1,Responsible for developing scalable applications.
+728,Data Engineer,"Automation Testing, JIRA, Airflow",7,Implement automated testing and deployment pipelines.
+729,QA Engineer,"Django, MySQL, Kotlin, Solidity, FastAPI, Agile",1,Work with cross-functional teams to build high-quality software.
+730,Backend Developer,"JavaScript, Blockchain, Automation Testing, Web3",5,Work with cross-functional teams to build high-quality software.
+731,Blockchain Developer,"Kubernetes, Deep Learning, PyTorch",2,Implement automated testing and deployment pipelines.
+732,ML Engineer,"Django, HTML, Flask, Kubernetes, Vue, Python",3,Participate in code reviews and improve system efficiency.
+733,Full Stack Developer,"TensorFlow, Machine Learning, AWS",7,Design and maintain cloud infrastructure.
+734,Product Manager,"iOS SDK, AWS, GCP",0,Work with cross-functional teams to build high-quality software.
+735,Cloud Architect,"Spark, Docker, Node.js",4,Design and maintain cloud infrastructure.
+736,Data Engineer,"Deep Learning, PyTorch, Solidity",7,Work with cross-functional teams to build high-quality software.
+737,Data Engineer,"Agile, Cybersecurity, Flask, Solidity",5,Design and maintain cloud infrastructure.
+738,Blockchain Developer,"Django, Hadoop, Agile, TensorFlow, Sketch, Cybersecurity",4,Implement automated testing and deployment pipelines.
+739,Data Engineer,"Spark, Airflow, Java, Vue, Docker, CI/CD",2,Responsible for developing scalable applications.
+740,QA Engineer,"GCP, Flask, Go, Spark, Swift, MySQL",1,Responsible for developing scalable applications.
+741,Product Manager,"SQL, Deep Learning, Airflow, Flask, React",3,Develop and optimize machine learning models.
+742,AI Engineer,"Kotlin, Agile, Vue, Figma, PyTorch",4,Develop and optimize machine learning models.
+743,DevOps Engineer,"Figma, Azure, Sketch, Django, SQL, Docker",7,Implement automated testing and deployment pipelines.
+744,Security Analyst,"Kafka, Deep Learning, Airflow, Azure, Automation Testing",5,Responsible for developing scalable applications.
+745,Frontend Developer,"Docker, Swift, HTML, Kotlin, Azure, AWS",7,Responsible for developing scalable applications.
+746,iOS Developer,"Web3, Python, JavaScript, C#, Solidity, Spring",0,Participate in code reviews and improve system efficiency.
+747,DevOps Engineer,"Hadoop, Airflow, Kubernetes, Figma, Vue, HTML",0,Work with cross-functional teams to build high-quality software.
+748,Backend Developer,"C#, MongoDB, Sketch, NLP, Kafka",2,Implement automated testing and deployment pipelines.
+749,Frontend Developer,"MongoDB, Kafka, Django, NLP",6,Work with cross-functional teams to build high-quality software.
+750,Blockchain Developer,"CI/CD, SQL, Spring, Hadoop, C#",2,Responsible for developing scalable applications.
+751,DevOps Engineer,"Kubernetes, Spark, React, CSS",5,Design and maintain cloud infrastructure.
+752,Frontend Developer,"C++, Kubernetes, CSS, Airflow, Flask, Spring",6,Work with cross-functional teams to build high-quality software.
+753,UI/UX Designer,"Sketch, NLP, Cybersecurity, CI/CD, Vue",4,Participate in code reviews and improve system efficiency.
+754,Frontend Developer,"Automation Testing, Spark, Flask",2,Implement automated testing and deployment pipelines.
+755,ML Engineer,"PostgreSQL, Docker, iOS SDK",6,Develop and optimize machine learning models.
+756,UI/UX Designer,"GCP, Web3, Machine Learning, Kubernetes, JavaScript, Python",5,Design and maintain cloud infrastructure.
+757,Data Scientist,"C#, Hadoop, iOS SDK, NLP",2,Participate in code reviews and improve system efficiency.
+758,Product Manager,"React, Figma, Sketch, PostgreSQL",4,Responsible for developing scalable applications.
+759,Data Engineer,"JavaScript, C#, Spark, Java, Python, NLP",5,Develop and optimize machine learning models.
+760,DevOps Engineer,"Angular, Solidity, Blockchain",6,Develop and optimize machine learning models.
+761,Blockchain Developer,"Airflow, Agile, Django, Kotlin, Machine Learning",1,Participate in code reviews and improve system efficiency.
+762,UI/UX Designer,"Swift, Solidity, TensorFlow, Java, HTML",4,Design and maintain cloud infrastructure.
+763,ML Engineer,"Angular, Azure, Blockchain, JIRA, iOS SDK, Flask",0,Responsible for developing scalable applications.
+764,AI Engineer,"Automation Testing, Python, Kafka, UI/UX",1,Design and maintain cloud infrastructure.
+765,Software Engineer,"Python, Selenium, Figma",2,Participate in code reviews and improve system efficiency.
+766,DevOps Engineer,"Figma, Android SDK, Django, Node.js, TensorFlow, Deep Learning",3,Develop and optimize machine learning models.
+767,Blockchain Developer,"Blockchain, Kafka, Angular, Solidity, CI/CD",6,Design and maintain cloud infrastructure.
+768,Full Stack Developer,"PyTorch, SQL, Kotlin, iOS SDK",5,Develop and optimize machine learning models.
+769,Full Stack Developer,"UI/UX, Figma, Deep Learning, AWS, Automation Testing",1,Work with cross-functional teams to build high-quality software.
+770,Frontend Developer,"Kafka, HTML, Angular, Spark",4,Implement automated testing and deployment pipelines.
+771,DevOps Engineer,"Android SDK, HTML, Blockchain",3,Participate in code reviews and improve system efficiency.
+772,iOS Developer,"Django, Airflow, React",7,Implement automated testing and deployment pipelines.
+773,UI/UX Designer,"Kafka, Flask, Spark, Kotlin, PyTorch",4,Work with cross-functional teams to build high-quality software.
+774,Full Stack Developer,"Vue, C#, PostgreSQL, Solidity, Kubernetes",6,Implement automated testing and deployment pipelines.
+775,Software Engineer,"Docker, Airflow, Python, MongoDB, iOS SDK",3,Participate in code reviews and improve system efficiency.
+776,Frontend Developer,"Machine Learning, Azure, Java",2,Develop and optimize machine learning models.
+777,Android Developer,"Swift, PyTorch, Azure, Django, PostgreSQL, Spark",3,Design and maintain cloud infrastructure.
+778,Blockchain Developer,"Docker, Web3, MongoDB, PyTorch, SQL, Java",6,Implement automated testing and deployment pipelines.
+779,Data Scientist,"JIRA, React, Vue, Swift",7,Develop and optimize machine learning models.
+780,Backend Developer,"Deep Learning, UI/UX, CSS, GCP, Kafka, CI/CD",4,Responsible for developing scalable applications.
+781,UI/UX Designer,"Agile, Django, Selenium, Solidity",7,Participate in code reviews and improve system efficiency.
+782,Frontend Developer,"AWS, C++, Android SDK",3,Participate in code reviews and improve system efficiency.
+783,Blockchain Developer,"CI/CD, Machine Learning, iOS SDK, Selenium",3,Responsible for developing scalable applications.
+784,Product Manager,"Machine Learning, CSS, Kotlin, Figma, PostgreSQL",0,Responsible for developing scalable applications.
+785,UI/UX Designer,"JavaScript, Cybersecurity, React",2,Responsible for developing scalable applications.
+786,ML Engineer,"SQL, JIRA, CI/CD, NLP, Airflow",1,Develop and optimize machine learning models.
+787,Frontend Developer,"Azure, Vue, Deep Learning, Web3, GCP",7,Work with cross-functional teams to build high-quality software.
+788,QA Engineer,"AWS, Airflow, MongoDB, PostgreSQL",0,Develop and optimize machine learning models.
+789,ML Engineer,"Machine Learning, PyTorch, Docker, Flask, Agile, JavaScript",6,Design and maintain cloud infrastructure.
+790,Full Stack Developer,"JavaScript, iOS SDK, Azure, SQL, Solidity, JIRA",0,Develop and optimize machine learning models.
+791,AI Engineer,"Spark, NLP, Python, Django",2,Develop and optimize machine learning models.
+792,ML Engineer,"Machine Learning, C#, Agile, Go, MongoDB, C++",3,Design and maintain cloud infrastructure.
+793,ML Engineer,"GCP, Blockchain, AWS",5,Implement automated testing and deployment pipelines.
+794,Product Manager,"C++, Spark, MongoDB, iOS SDK, PyTorch, MySQL",5,Implement automated testing and deployment pipelines.
+795,iOS Developer,"Airflow, Machine Learning, Kubernetes, Spring, Kafka",7,Work with cross-functional teams to build high-quality software.
+796,Frontend Developer,"iOS SDK, Node.js, Sketch",0,Implement automated testing and deployment pipelines.
+797,Frontend Developer,"Angular, Airflow, Django, Java, NLP, Node.js",3,Work with cross-functional teams to build high-quality software.
+798,Backend Developer,"MySQL, Java, Deep Learning, Flask, Angular, Docker",0,Implement automated testing and deployment pipelines.
+799,Full Stack Developer,"Blockchain, Automation Testing, C++, iOS SDK, Node.js",1,Design and maintain cloud infrastructure.
+800,AI Engineer,"FastAPI, Blockchain, JIRA, GCP, Flask",3,Develop and optimize machine learning models.
+801,QA Engineer,"Django, MySQL, Kotlin",3,Responsible for developing scalable applications.
+802,AI Engineer,"C++, FastAPI, MySQL",2,Participate in code reviews and improve system efficiency.
+803,Frontend Developer,"Automation Testing, Spark, CI/CD, Swift, PostgreSQL, Airflow",5,Participate in code reviews and improve system efficiency.
+804,Software Engineer,"Kotlin, Azure, CSS, Selenium, Node.js, CI/CD",3,Responsible for developing scalable applications.
+805,iOS Developer,"Deep Learning, React, Spring, Node.js, Go, Solidity",2,Participate in code reviews and improve system efficiency.
+806,QA Engineer,"Go, MongoDB, JIRA, Sketch, AWS, TensorFlow",4,Work with cross-functional teams to build high-quality software.
+807,Blockchain Developer,"Spark, TensorFlow, Sketch, Kubernetes, Web3, Spring",4,Develop and optimize machine learning models.
+808,QA Engineer,"PyTorch, MySQL, Web3, Hadoop",2,Implement automated testing and deployment pipelines.
+809,Backend Developer,"Angular, Cybersecurity, Deep Learning, Java, Django, Hadoop",0,Work with cross-functional teams to build high-quality software.
+810,Data Scientist,"FastAPI, JIRA, SQL",2,Develop and optimize machine learning models.
+811,Data Scientist,"HTML, FastAPI, Angular",0,Develop and optimize machine learning models.
+812,Blockchain Developer,"Web3, Flask, Vue",6,Implement automated testing and deployment pipelines.
+813,ML Engineer,"Automation Testing, Cybersecurity, Azure, Python",5,Work with cross-functional teams to build high-quality software.
+814,Full Stack Developer,"Django, Python, GCP, MySQL",3,Develop and optimize machine learning models.
+815,Data Engineer,"Automation Testing, Cybersecurity, Django, MongoDB, MySQL",3,Design and maintain cloud infrastructure.
+816,Backend Developer,"Solidity, PostgreSQL, FastAPI, Java, Kubernetes",7,Design and maintain cloud infrastructure.
+817,DevOps Engineer,"Azure, Kotlin, Kafka, SQL, PostgreSQL",4,Implement automated testing and deployment pipelines.
+818,ML Engineer,"UI/UX, Kubernetes, React, Solidity",3,Work with cross-functional teams to build high-quality software.
+819,Blockchain Developer,"AWS, Kotlin, MySQL, Java, JavaScript, MongoDB",3,Implement automated testing and deployment pipelines.
+820,DevOps Engineer,"Azure, Django, Automation Testing, Android SDK",4,Work with cross-functional teams to build high-quality software.
+821,Backend Developer,"PostgreSQL, Blockchain, Vue, Machine Learning, MongoDB, AWS",7,Work with cross-functional teams to build high-quality software.
+822,Data Scientist,"Kubernetes, Agile, FastAPI, Android SDK",1,Design and maintain cloud infrastructure.
+823,Frontend Developer,"Angular, React, Automation Testing, Web3, Python, HTML",3,Participate in code reviews and improve system efficiency.
+824,UI/UX Designer,"iOS SDK, CSS, Selenium, Blockchain, Node.js",7,Develop and optimize machine learning models.
+825,QA Engineer,"MongoDB, JIRA, Go, GCP, Hadoop",1,Implement automated testing and deployment pipelines.
+826,Blockchain Developer,"Kotlin, PyTorch, Automation Testing, TensorFlow, Airflow, MongoDB",7,Develop and optimize machine learning models.
+827,Cloud Architect,"Solidity, Go, Airflow, MongoDB, Sketch, GCP",3,Participate in code reviews and improve system efficiency.
+828,Product Manager,"Spring, GCP, Spark",7,Develop and optimize machine learning models.
+829,Android Developer,"Flask, MongoDB, Sketch",2,Implement automated testing and deployment pipelines.
+830,Full Stack Developer,"Cybersecurity, TensorFlow, Automation Testing, CSS",6,Develop and optimize machine learning models.
+831,Security Analyst,"Vue, CI/CD, Selenium, React, C++, Deep Learning",0,Work with cross-functional teams to build high-quality software.
+832,UI/UX Designer,"Angular, UI/UX, Blockchain",0,Responsible for developing scalable applications.
+833,QA Engineer,"PyTorch, Blockchain, SQL, JavaScript, Swift",0,Participate in code reviews and improve system efficiency.
+834,DevOps Engineer,"Web3, Spark, iOS SDK, CSS, FastAPI",6,Responsible for developing scalable applications.
+835,Blockchain Developer,"Docker, Cybersecurity, Java",7,Responsible for developing scalable applications.
+836,Frontend Developer,"Angular, NLP, Solidity, iOS SDK, Docker, Machine Learning",3,Responsible for developing scalable applications.
+837,Security Analyst,"PyTorch, Figma, Node.js",4,Design and maintain cloud infrastructure.
+838,DevOps Engineer,"Java, SQL, Go, Python, Kotlin",2,Work with cross-functional teams to build high-quality software.
+839,iOS Developer,"UI/UX, JIRA, Spring, Agile, GCP, NLP",3,Participate in code reviews and improve system efficiency.
+840,ML Engineer,"Selenium, Spring, Java, HTML, Agile",1,Work with cross-functional teams to build high-quality software.
+841,QA Engineer,"Sketch, JIRA, Flask, Azure, Blockchain, Kafka",7,Responsible for developing scalable applications.
+842,Frontend Developer,"Hadoop, C++, Selenium, React, Azure, FastAPI",1,Implement automated testing and deployment pipelines.
+843,Software Engineer,"Blockchain, Flask, HTML, Django, Airflow",1,Design and maintain cloud infrastructure.
+844,Blockchain Developer,"C++, CI/CD, PostgreSQL",4,Work with cross-functional teams to build high-quality software.
+845,Cloud Architect,"Node.js, Vue, FastAPI",7,Responsible for developing scalable applications.
+846,Product Manager,"Hadoop, Spring, Sketch",0,Implement automated testing and deployment pipelines.
+847,Security Analyst,"Python, AWS, PyTorch, UI/UX, CSS",2,Design and maintain cloud infrastructure.
+848,DevOps Engineer,"Airflow, React, Automation Testing, Machine Learning, iOS SDK, Python",7,Participate in code reviews and improve system efficiency.
+849,Product Manager,"PostgreSQL, Python, PyTorch, Selenium, Angular, Deep Learning",5,Work with cross-functional teams to build high-quality software.
+850,iOS Developer,"Agile, JIRA, UI/UX, CSS, Spring, Flask",2,Responsible for developing scalable applications.
+851,Data Engineer,"AWS, Kotlin, Go, TensorFlow, Docker, Azure",5,Work with cross-functional teams to build high-quality software.
+852,DevOps Engineer,"Agile, Kafka, Flask, Blockchain, UI/UX",4,Implement automated testing and deployment pipelines.
+853,Security Analyst,"Kotlin, Hadoop, Go",1,Responsible for developing scalable applications.
+854,UI/UX Designer,"Flask, Deep Learning, TensorFlow, Cybersecurity, FastAPI, Spark",6,Implement automated testing and deployment pipelines.
+855,Android Developer,"MySQL, CSS, Java, Go, Kubernetes",2,Implement automated testing and deployment pipelines.
+856,Data Engineer,"Kafka, Android SDK, Web3, NLP, TensorFlow, UI/UX",1,Participate in code reviews and improve system efficiency.
+857,Cloud Architect,"JavaScript, Angular, AWS",2,Design and maintain cloud infrastructure.
+858,Data Scientist,"PostgreSQL, MySQL, SQL, Selenium, TensorFlow",7,Implement automated testing and deployment pipelines.
+859,Frontend Developer,"Spark, CSS, FastAPI, JavaScript",4,Develop and optimize machine learning models.
+860,QA Engineer,"Figma, GCP, Blockchain, JavaScript, FastAPI, Kafka",2,Implement automated testing and deployment pipelines.
+861,UI/UX Designer,"Kubernetes, JavaScript, CI/CD, GCP, FastAPI",1,Develop and optimize machine learning models.
+862,QA Engineer,"Hadoop, AWS, C++, PyTorch",2,Participate in code reviews and improve system efficiency.
+863,Software Engineer,"Selenium, NLP, Airflow, SQL",6,Implement automated testing and deployment pipelines.
+864,Security Analyst,"Airflow, Automation Testing, PyTorch, Vue, Machine Learning, Docker",1,Responsible for developing scalable applications.
+865,DevOps Engineer,"Azure, Automation Testing, Go, PostgreSQL, NLP, Machine Learning",1,Develop and optimize machine learning models.
+866,iOS Developer,"PostgreSQL, PyTorch, Agile",1,Design and maintain cloud infrastructure.
+867,Cloud Architect,"Spring, JavaScript, Swift, Solidity, C#, Flask",6,Implement automated testing and deployment pipelines.
+868,ML Engineer,"Node.js, NLP, Web3, Spring",1,Implement automated testing and deployment pipelines.
+869,Security Analyst,"Cybersecurity, Solidity, Azure",2,Implement automated testing and deployment pipelines.
+870,Frontend Developer,"AWS, Kubernetes, MySQL, JavaScript, Airflow",0,Work with cross-functional teams to build high-quality software.
+871,Data Scientist,"Swift, MySQL, Deep Learning, HTML, Automation Testing",7,Work with cross-functional teams to build high-quality software.
+872,Product Manager,"Machine Learning, Figma, JIRA, FastAPI, Selenium, Kotlin",4,Responsible for developing scalable applications.
+873,Data Engineer,"C++, JavaScript, Agile, PostgreSQL, FastAPI, Vue",0,Work with cross-functional teams to build high-quality software.
+874,Security Analyst,"Azure, iOS SDK, Deep Learning",2,Develop and optimize machine learning models.
+875,Data Scientist,"AWS, Kafka, Figma, Vue, Python, React",4,Work with cross-functional teams to build high-quality software.
+876,Product Manager,"NLP, Node.js, HTML, Figma, PostgreSQL, C#",2,Participate in code reviews and improve system efficiency.
+877,Frontend Developer,"Blockchain, Sketch, Azure",1,Implement automated testing and deployment pipelines.
+878,Product Manager,"Kotlin, Spring, Hadoop, CI/CD, Python, UI/UX",3,Participate in code reviews and improve system efficiency.
+879,Android Developer,"iOS SDK, AWS, PostgreSQL, SQL, JIRA, Angular",5,Implement automated testing and deployment pipelines.
+880,Product Manager,"GCP, Spring, Angular",2,Design and maintain cloud infrastructure.
+881,AI Engineer,"NLP, Spring, Sketch",0,Implement automated testing and deployment pipelines.
+882,Backend Developer,"Web3, Swift, Automation Testing, Node.js, Blockchain",3,Responsible for developing scalable applications.
+883,Cloud Architect,"Swift, GCP, Deep Learning",4,Participate in code reviews and improve system efficiency.
+884,Product Manager,"React, Azure, Automation Testing, Python, JavaScript",0,Responsible for developing scalable applications.
+885,Full Stack Developer,"Agile, NLP, Machine Learning",3,Work with cross-functional teams to build high-quality software.
+886,Cloud Architect,"React, Airflow, Machine Learning",5,Responsible for developing scalable applications.
+887,Blockchain Developer,"PostgreSQL, Flask, Blockchain",1,Develop and optimize machine learning models.
+888,UI/UX Designer,"GCP, C#, Blockchain",3,Work with cross-functional teams to build high-quality software.
+889,Cloud Architect,"TensorFlow, CSS, Sketch",3,Design and maintain cloud infrastructure.
+890,Frontend Developer,"SQL, TensorFlow, PostgreSQL, UI/UX, Node.js, MongoDB",3,Work with cross-functional teams to build high-quality software.
+891,AI Engineer,"Node.js, SQL, JavaScript, Airflow, PyTorch, Cybersecurity",6,Design and maintain cloud infrastructure.
+892,QA Engineer,"GCP, PyTorch, Web3, FastAPI, SQL, Cybersecurity",7,Develop and optimize machine learning models.
+893,Blockchain Developer,"AWS, Vue, Angular, HTML",0,Implement automated testing and deployment pipelines.
+894,DevOps Engineer,"Airflow, Cybersecurity, Kotlin, Node.js",4,Develop and optimize machine learning models.
+895,UI/UX Designer,"Automation Testing, UI/UX, Flask, CSS, Hadoop, CI/CD",5,Design and maintain cloud infrastructure.
+896,AI Engineer,"Airflow, TensorFlow, React, JIRA, Angular",0,Design and maintain cloud infrastructure.
+897,Product Manager,"Angular, Java, NLP, Flask, JIRA",2,Implement automated testing and deployment pipelines.
+898,DevOps Engineer,"React, Hadoop, C++",4,Responsible for developing scalable applications.
+899,Data Engineer,"Deep Learning, Android SDK, SQL, Automation Testing, Sketch, Flask",6,Responsible for developing scalable applications.
+900,Product Manager,"Flask, Swift, Automation Testing, MongoDB",5,Responsible for developing scalable applications.
+901,DevOps Engineer,"TensorFlow, C++, PostgreSQL, React, Solidity",6,Design and maintain cloud infrastructure.
+902,Data Scientist,"Web3, UI/UX, Angular, Spring, JIRA, Deep Learning",4,Develop and optimize machine learning models.
+903,Data Engineer,"MongoDB, C#, Angular, Azure",4,Work with cross-functional teams to build high-quality software.
+904,Android Developer,"NLP, UI/UX, JavaScript, Automation Testing",5,Work with cross-functional teams to build high-quality software.
+905,Cloud Architect,"Automation Testing, Hadoop, iOS SDK, Deep Learning, MySQL",4,Develop and optimize machine learning models.
+906,Backend Developer,"MySQL, Azure, Node.js, Kafka, Docker",2,Responsible for developing scalable applications.
+907,QA Engineer,"Java, CSS, JavaScript, CI/CD",5,Implement automated testing and deployment pipelines.
+908,AI Engineer,"Blockchain, FastAPI, Kubernetes, Java",1,Design and maintain cloud infrastructure.
+909,Software Engineer,"Kotlin, JIRA, Docker, NLP, Android SDK, Go",3,Participate in code reviews and improve system efficiency.
+910,UI/UX Designer,"NLP, Android SDK, Java, AWS, TensorFlow, GCP",7,Design and maintain cloud infrastructure.
+911,Frontend Developer,"Kotlin, C++, Figma",0,Implement automated testing and deployment pipelines.
+912,Data Engineer,"UI/UX, Blockchain, Angular, Kotlin",7,Develop and optimize machine learning models.
+913,iOS Developer,"Vue, Deep Learning, Node.js",7,Work with cross-functional teams to build high-quality software.
+914,Product Manager,"JavaScript, C#, TensorFlow, Kotlin, CI/CD",2,Responsible for developing scalable applications.
+915,Android Developer,"Swift, Sketch, NLP, UI/UX, Java",1,Work with cross-functional teams to build high-quality software.
+916,QA Engineer,"Azure, Kubernetes, Deep Learning",6,Develop and optimize machine learning models.
+917,Blockchain Developer,"Flask, HTML, Spark, MySQL",5,Develop and optimize machine learning models.
+918,Data Engineer,"Angular, iOS SDK, PyTorch",4,Develop and optimize machine learning models.
+919,Full Stack Developer,"CI/CD, Flask, Spring, Agile",3,Design and maintain cloud infrastructure.
+920,DevOps Engineer,"Android SDK, Web3, NLP, TensorFlow, Angular",3,Design and maintain cloud infrastructure.
+921,DevOps Engineer,"Node.js, Java, Web3, MongoDB",4,Design and maintain cloud infrastructure.
+922,Data Scientist,"Automation Testing, PyTorch, Flask, Docker",1,Responsible for developing scalable applications.
+923,Backend Developer,"Android SDK, Sketch, Flask",2,Design and maintain cloud infrastructure.
+924,Cloud Architect,"JIRA, C++, TensorFlow, iOS SDK, Airflow, Angular",7,Work with cross-functional teams to build high-quality software.
+925,Android Developer,"Hadoop, GCP, Figma, CSS, PyTorch, MySQL",1,Design and maintain cloud infrastructure.
+926,Android Developer,"Kubernetes, Blockchain, HTML, Java, Kafka, Hadoop",2,Implement automated testing and deployment pipelines.
+927,AI Engineer,"Spark, MySQL, FastAPI, Solidity, Deep Learning",6,Work with cross-functional teams to build high-quality software.
+928,Data Scientist,"UI/UX, Docker, Hadoop, Spark, iOS SDK",6,Responsible for developing scalable applications.
+929,Frontend Developer,"MongoDB, Django, Python",5,Work with cross-functional teams to build high-quality software.
+930,Data Scientist,"Java, Django, Automation Testing, MongoDB, CI/CD",0,Participate in code reviews and improve system efficiency.
+931,QA Engineer,"GCP, Blockchain, Spark, Agile",1,Participate in code reviews and improve system efficiency.
+932,ML Engineer,"PostgreSQL, Azure, MongoDB, Django, Android SDK, Automation Testing",2,Design and maintain cloud infrastructure.
+933,Data Scientist,"CSS, Kubernetes, Swift",3,Implement automated testing and deployment pipelines.
+934,Frontend Developer,"JIRA, Blockchain, Azure, C#",4,Develop and optimize machine learning models.
+935,Data Engineer,"Kubernetes, PostgreSQL, Web3",1,Implement automated testing and deployment pipelines.
+936,Security Analyst,"Deep Learning, MongoDB, Swift, Angular",7,Develop and optimize machine learning models.
+937,DevOps Engineer,"Agile, Kubernetes, Angular, UI/UX",1,Responsible for developing scalable applications.
+938,Full Stack Developer,"UI/UX, Web3, C#",7,Design and maintain cloud infrastructure.
+939,Backend Developer,"JIRA, AWS, Kubernetes, Automation Testing, Node.js",0,Implement automated testing and deployment pipelines.
+940,Data Engineer,"Docker, iOS SDK, HTML, C++, C#",3,Participate in code reviews and improve system efficiency.
+941,Full Stack Developer,"Java, JavaScript, Automation Testing",1,Participate in code reviews and improve system efficiency.
+942,AI Engineer,"C++, Kafka, CI/CD, TensorFlow, Java, Android SDK",7,Work with cross-functional teams to build high-quality software.
+943,Data Scientist,"Hadoop, FastAPI, Java, Figma, Blockchain, Agile",4,Responsible for developing scalable applications.
+944,Android Developer,"Solidity, Web3, AWS, Kubernetes, SQL",1,Develop and optimize machine learning models.
+945,Data Scientist,"Docker, AWS, UI/UX, CI/CD, Python, C++",7,Implement automated testing and deployment pipelines.
+946,QA Engineer,"Go, Android SDK, Agile, Web3, Automation Testing",2,Participate in code reviews and improve system efficiency.
+947,iOS Developer,"FastAPI, CSS, C#, NLP",2,Work with cross-functional teams to build high-quality software.
+948,Backend Developer,"Flask, PyTorch, AWS",5,Develop and optimize machine learning models.
+949,Android Developer,"FastAPI, MySQL, C++, Go",7,Develop and optimize machine learning models.
+950,Frontend Developer,"Blockchain, JIRA, Azure, PostgreSQL, Selenium",6,Responsible for developing scalable applications.
+951,iOS Developer,"CSS, C#, GCP, Node.js",0,Design and maintain cloud infrastructure.
+952,DevOps Engineer,"MySQL, PyTorch, C++, Kotlin",3,Work with cross-functional teams to build high-quality software.
+953,Frontend Developer,"Angular, JavaScript, C++",0,Design and maintain cloud infrastructure.
+954,AI Engineer,"SQL, JIRA, PyTorch, Sketch",1,Work with cross-functional teams to build high-quality software.
+955,Product Manager,"Spark, Automation Testing, Java, GCP",1,Design and maintain cloud infrastructure.
+956,DevOps Engineer,"Airflow, Go, Kubernetes",0,Design and maintain cloud infrastructure.
+957,Blockchain Developer,"Python, Spark, Java, iOS SDK",3,Participate in code reviews and improve system efficiency.
+958,Frontend Developer,"Spring, Deep Learning, C++, Automation Testing, Cybersecurity",4,Design and maintain cloud infrastructure.
+959,ML Engineer,"JIRA, Machine Learning, Sketch, MySQL, Vue, UI/UX",5,Implement automated testing and deployment pipelines.
+960,ML Engineer,"C#, Deep Learning, Machine Learning, SQL, AWS",4,Responsible for developing scalable applications.
+961,Data Engineer,"Node.js, Kafka, Cybersecurity, Kubernetes, Spark, Azure",7,Implement automated testing and deployment pipelines.
+962,Data Engineer,"Kubernetes, Automation Testing, Angular",4,Responsible for developing scalable applications.
+963,Cloud Architect,"GCP, Figma, NLP, Machine Learning, CI/CD, Cybersecurity",3,Responsible for developing scalable applications.
+964,AI Engineer,"CSS, JavaScript, Automation Testing, Azure",4,Design and maintain cloud infrastructure.
+965,iOS Developer,"Sketch, React, Java, Airflow, Web3, JIRA",5,Participate in code reviews and improve system efficiency.
+966,Full Stack Developer,"Sketch, Java, Web3, Go, JIRA",2,Participate in code reviews and improve system efficiency.
+967,Cloud Architect,"Swift, Automation Testing, Figma, C++, Solidity",6,Participate in code reviews and improve system efficiency.
+968,DevOps Engineer,"Cybersecurity, Sketch, Selenium",6,Develop and optimize machine learning models.
+969,Frontend Developer,"Docker, FastAPI, UI/UX, MySQL, Kafka, Solidity",6,Design and maintain cloud infrastructure.
+970,Full Stack Developer,"Kotlin, C++, CI/CD, Kafka, Automation Testing",5,Responsible for developing scalable applications.
+971,Data Engineer,"Kafka, MySQL, Deep Learning, AWS",4,Work with cross-functional teams to build high-quality software.
+972,AI Engineer,"Docker, Android SDK, Angular, Kotlin",5,Participate in code reviews and improve system efficiency.
+973,DevOps Engineer,"C#, Airflow, Cybersecurity, Web3",1,Implement automated testing and deployment pipelines.
+974,DevOps Engineer,"SQL, Blockchain, Automation Testing, PostgreSQL",4,Participate in code reviews and improve system efficiency.
+975,Security Analyst,"Docker, Swift, iOS SDK",1,Work with cross-functional teams to build high-quality software.
+976,Data Engineer,"GCP, MySQL, C++, Deep Learning, SQL, Solidity",1,Design and maintain cloud infrastructure.
+977,AI Engineer,"Web3, CI/CD, React, Automation Testing, Node.js, Airflow",0,Implement automated testing and deployment pipelines.
+978,DevOps Engineer,"TensorFlow, C#, CI/CD, Hadoop, Figma",4,Develop and optimize machine learning models.
+979,Blockchain Developer,"PostgreSQL, Agile, Web3",5,Responsible for developing scalable applications.
+980,Full Stack Developer,"Sketch, Java, Web3, Django",1,Develop and optimize machine learning models.
+981,Backend Developer,"Angular, Android SDK, iOS SDK, UI/UX, PyTorch",0,Implement automated testing and deployment pipelines.
+982,Frontend Developer,"iOS SDK, Python, C++, UI/UX, Azure",7,Participate in code reviews and improve system efficiency.
+983,DevOps Engineer,"Solidity, iOS SDK, React, Web3",0,Responsible for developing scalable applications.
+984,UI/UX Designer,"Deep Learning, Blockchain, UI/UX",3,Work with cross-functional teams to build high-quality software.
+985,Security Analyst,"Vue, Flask, Azure, UI/UX",2,Implement automated testing and deployment pipelines.
+986,UI/UX Designer,"Sketch, Azure, NLP, Figma",0,Responsible for developing scalable applications.
+987,Data Engineer,"Kubernetes, Cybersecurity, Kafka, Web3",5,Work with cross-functional teams to build high-quality software.
+988,Frontend Developer,"Agile, Go, UI/UX, C++, Spring, JIRA",1,Participate in code reviews and improve system efficiency.
+989,Software Engineer,"UI/UX, React, Kotlin, Kafka, Node.js, JavaScript",5,Implement automated testing and deployment pipelines.
+990,Blockchain Developer,"Node.js, Agile, Angular, Spring, Solidity, Java",1,Design and maintain cloud infrastructure.
+991,Product Manager,"Java, Django, Deep Learning",1,Work with cross-functional teams to build high-quality software.
+992,Blockchain Developer,"Sketch, Figma, PyTorch, Blockchain, Spring",6,Participate in code reviews and improve system efficiency.
+993,Android Developer,"Java, Blockchain, Hadoop, Kotlin",2,Implement automated testing and deployment pipelines.
+994,Android Developer,"TensorFlow, Go, Python, JavaScript, GCP",5,Work with cross-functional teams to build high-quality software.
+995,UI/UX Designer,"CI/CD, Blockchain, C#, Figma",7,Work with cross-functional teams to build high-quality software.
+996,Android Developer,"Sketch, Go, Node.js, Java, SQL, Blockchain",5,Develop and optimize machine learning models.
+997,Product Manager,"Airflow, Blockchain, SQL, Python",0,Participate in code reviews and improve system efficiency.
+998,QA Engineer,"Docker, Android SDK, Automation Testing",1,Work with cross-functional teams to build high-quality software.
+999,Security Analyst,"Spring, C++, Airflow, Spark",3,Responsible for developing scalable applications.
+1000,Cloud Architect,"CI/CD, Airflow, C++, Machine Learning, FastAPI",7,Design and maintain cloud infrastructure.
+1001,Data Engineer,"Azure, Android SDK, Deep Learning, GCP",2,Develop and optimize machine learning models.
+1002,Frontend Developer,"Swift, Automation Testing, CI/CD, Kubernetes, iOS SDK, Angular",6,Develop and optimize machine learning models.
+1003,Full Stack Developer,"Flask, Figma, Agile",5,Design and maintain cloud infrastructure.
+1004,iOS Developer,"Airflow, MySQL, C++, PyTorch",4,Work with cross-functional teams to build high-quality software.
+1005,Software Engineer,"Spark, Blockchain, PostgreSQL, Kubernetes, Flask",4,Responsible for developing scalable applications.
+1006,UI/UX Designer,"Azure, Swift, Docker, MySQL, NLP",5,Implement automated testing and deployment pipelines.
+1007,Data Scientist,"Angular, AWS, Machine Learning, Agile, PyTorch",2,Implement automated testing and deployment pipelines.
+1008,Blockchain Developer,"Automation Testing, Python, Kubernetes, Airflow",0,Implement automated testing and deployment pipelines.
+1009,Blockchain Developer,"Django, Blockchain, C++, Machine Learning, Node.js, UI/UX",1,Implement automated testing and deployment pipelines.
+1010,DevOps Engineer,"Solidity, HTML, Kafka, Java",3,Design and maintain cloud infrastructure.
+1011,ML Engineer,"React, Node.js, Azure",1,Work with cross-functional teams to build high-quality software.
+1012,Data Scientist,"Cybersecurity, Docker, Hadoop, Solidity, NLP, FastAPI",4,Work with cross-functional teams to build high-quality software.
+1013,UI/UX Designer,"Go, AWS, Vue",2,Participate in code reviews and improve system efficiency.
+1014,Full Stack Developer,"Flask, Docker, React, Kotlin",3,Work with cross-functional teams to build high-quality software.
+1015,UI/UX Designer,"CI/CD, Python, iOS SDK, TensorFlow, Selenium, Deep Learning",3,Implement automated testing and deployment pipelines.
+1016,UI/UX Designer,"Hadoop, Figma, Blockchain, Web3",6,Participate in code reviews and improve system efficiency.
+1017,AI Engineer,"FastAPI, Cybersecurity, PostgreSQL, NLP, Selenium, Solidity",2,Implement automated testing and deployment pipelines.
+1018,Backend Developer,"Automation Testing, PostgreSQL, Airflow, Python, Solidity, Vue",0,Participate in code reviews and improve system efficiency.
+1019,Security Analyst,"Automation Testing, Spring, TensorFlow, Azure",6,Participate in code reviews and improve system efficiency.
+1020,QA Engineer,"JIRA, Agile, Python, C++",5,Responsible for developing scalable applications.
+1021,QA Engineer,"Figma, Flask, Kafka, C#, Django",5,Design and maintain cloud infrastructure.
+1022,iOS Developer,"PyTorch, CI/CD, Angular, FastAPI",5,Work with cross-functional teams to build high-quality software.
+1023,ML Engineer,"Swift, NLP, SQL",2,Participate in code reviews and improve system efficiency.
+1024,Software Engineer,"Spring, Kotlin, Go, Django",6,Responsible for developing scalable applications.
+1025,Frontend Developer,"Flask, JavaScript, Kubernetes, UI/UX",4,Participate in code reviews and improve system efficiency.
+1026,Android Developer,"FastAPI, JIRA, Swift, Blockchain",4,Develop and optimize machine learning models.
+1027,Software Engineer,"Go, Django, JIRA, Automation Testing, Kafka",6,Participate in code reviews and improve system efficiency.
+1028,iOS Developer,"iOS SDK, Vue, AWS, Sketch",3,Work with cross-functional teams to build high-quality software.
+1029,QA Engineer,"CI/CD, Hadoop, Deep Learning",3,Implement automated testing and deployment pipelines.
+1030,Android Developer,"Cybersecurity, Kotlin, Node.js",6,Responsible for developing scalable applications.
+1031,Frontend Developer,"Python, Automation Testing, Vue, GCP, Selenium, FastAPI",5,Design and maintain cloud infrastructure.
+1032,QA Engineer,"Agile, Solidity, C#",1,Implement automated testing and deployment pipelines.
+1033,Blockchain Developer,"MongoDB, Blockchain, Django, Cybersecurity",2,Responsible for developing scalable applications.
+1034,Full Stack Developer,"Django, NLP, iOS SDK, Angular",1,Implement automated testing and deployment pipelines.
+1035,Product Manager,"Automation Testing, Figma, Cybersecurity",0,Implement automated testing and deployment pipelines.
+1036,Full Stack Developer,"GCP, iOS SDK, Airflow, SQL",1,Design and maintain cloud infrastructure.
+1037,Data Scientist,"Node.js, Django, Python",6,Participate in code reviews and improve system efficiency.
+1038,iOS Developer,"HTML, CI/CD, Solidity, C++, Swift, Node.js",7,Work with cross-functional teams to build high-quality software.
+1039,Data Scientist,"C#, Solidity, Go, Sketch, Spark, Machine Learning",2,Develop and optimize machine learning models.
+1040,iOS Developer,"Swift, Cybersecurity, C#, MongoDB, Django, TensorFlow",6,Responsible for developing scalable applications.
+1041,Data Scientist,"FastAPI, JIRA, Azure, MySQL, TensorFlow",5,Participate in code reviews and improve system efficiency.
+1042,Backend Developer,"Python, Airflow, FastAPI",3,Work with cross-functional teams to build high-quality software.
+1043,Full Stack Developer,"Swift, Vue, Android SDK, Kotlin",5,Participate in code reviews and improve system efficiency.
+1044,QA Engineer,"JIRA, Spark, Kotlin, Go, Flask, Spring",3,Develop and optimize machine learning models.
+1045,Android Developer,"Sketch, C#, Airflow",2,Develop and optimize machine learning models.
+1046,iOS Developer,"Automation Testing, Python, Airflow, Docker, Kubernetes",5,Participate in code reviews and improve system efficiency.
+1047,Backend Developer,"SQL, Kafka, Spark, Sketch, Deep Learning",3,Develop and optimize machine learning models.
+1048,Security Analyst,"Selenium, CSS, PostgreSQL, FastAPI, Swift, Sketch",7,Responsible for developing scalable applications.
+1049,DevOps Engineer,"Deep Learning, Azure, NLP",6,Develop and optimize machine learning models.
+1050,ML Engineer,"NLP, Blockchain, UI/UX, Web3",3,Implement automated testing and deployment pipelines.
+1051,Security Analyst,"AWS, GCP, UI/UX, Vue, Go, Django",4,Responsible for developing scalable applications.
+1052,ML Engineer,"MongoDB, Cybersecurity, Django",2,Responsible for developing scalable applications.
+1053,Software Engineer,"Blockchain, Kotlin, Figma",3,Design and maintain cloud infrastructure.
+1054,Cloud Architect,"Agile, Cybersecurity, HTML",0,Participate in code reviews and improve system efficiency.
+1055,Backend Developer,"NLP, Agile, PostgreSQL, Java",3,Develop and optimize machine learning models.
+1056,DevOps Engineer,"AWS, Python, Kubernetes, Spring, CI/CD, PostgreSQL",3,Develop and optimize machine learning models.
+1057,ML Engineer,"JavaScript, Kubernetes, Spring, C#, FastAPI, Go",5,Develop and optimize machine learning models.
+1058,Security Analyst,"Swift, UI/UX, Spark, Machine Learning, Figma",3,Design and maintain cloud infrastructure.
+1059,Backend Developer,"Blockchain, FastAPI, CI/CD, iOS SDK, Python, Android SDK",0,Design and maintain cloud infrastructure.
+1060,Cloud Architect,"Angular, Node.js, Hadoop",1,Develop and optimize machine learning models.
+1061,Data Scientist,"FastAPI, React, Agile",0,Design and maintain cloud infrastructure.
+1062,UI/UX Designer,"Flask, Vue, Kotlin, Android SDK, JIRA, AWS",0,Develop and optimize machine learning models.
+1063,Product Manager,"React, Web3, Docker",7,Work with cross-functional teams to build high-quality software.
+1064,Product Manager,"Azure, Hadoop, Agile, Android SDK, CSS",5,Develop and optimize machine learning models.
+1065,Full Stack Developer,"MongoDB, PostgreSQL, TensorFlow, Agile, React",5,Develop and optimize machine learning models.
+1066,Security Analyst,"PyTorch, Selenium, Airflow",2,Develop and optimize machine learning models.
+1067,ML Engineer,"TensorFlow, Web3, Figma, HTML",6,Responsible for developing scalable applications.
+1068,DevOps Engineer,"Sketch, Web3, CSS",5,Participate in code reviews and improve system efficiency.
+1069,UI/UX Designer,"JavaScript, CI/CD, Flask, Java",4,Work with cross-functional teams to build high-quality software.
+1070,Data Engineer,"JavaScript, CSS, CI/CD, Blockchain",2,Design and maintain cloud infrastructure.
+1071,Software Engineer,"Sketch, Blockchain, UI/UX, Android SDK",5,Implement automated testing and deployment pipelines.
+1072,Software Engineer,"Python, Automation Testing, Solidity, Blockchain",1,Responsible for developing scalable applications.
+1073,UI/UX Designer,"Machine Learning, Spring, FastAPI, iOS SDK, Flask",6,Implement automated testing and deployment pipelines.
+1074,Android Developer,"Swift, AWS, SQL, Cybersecurity, Kubernetes, Node.js",0,Participate in code reviews and improve system efficiency.
+1075,Product Manager,"Automation Testing, FastAPI, Solidity, JavaScript, Angular",7,Work with cross-functional teams to build high-quality software.
+1076,Software Engineer,"UI/UX, Cybersecurity, FastAPI, Spark",4,Design and maintain cloud infrastructure.
+1077,AI Engineer,"SQL, Python, Android SDK",5,Design and maintain cloud infrastructure.
+1078,ML Engineer,"Airflow, FastAPI, Vue, Selenium",7,Implement automated testing and deployment pipelines.
+1079,Data Engineer,"Hadoop, Spring, PostgreSQL",7,Responsible for developing scalable applications.
+1080,Full Stack Developer,"CI/CD, AWS, Airflow",0,Responsible for developing scalable applications.
+1081,ML Engineer,"CI/CD, Cybersecurity, PyTorch, AWS",0,Develop and optimize machine learning models.
+1082,Blockchain Developer,"Kafka, Solidity, Hadoop, Django, Kubernetes",3,Develop and optimize machine learning models.
+1083,Frontend Developer,"Django, HTML, Python, MySQL, Kubernetes",5,Work with cross-functional teams to build high-quality software.
+1084,Android Developer,"Spark, Azure, Automation Testing, Machine Learning, Selenium",4,Develop and optimize machine learning models.
+1085,AI Engineer,"Figma, Airflow, MongoDB, Solidity, UI/UX, TensorFlow",7,Implement automated testing and deployment pipelines.
+1086,iOS Developer,"C#, Java, Hadoop, Kafka, Solidity, Django",7,Design and maintain cloud infrastructure.
+1087,Blockchain Developer,"AWS, TensorFlow, Kubernetes, CI/CD, Spring",4,Implement automated testing and deployment pipelines.
+1088,Data Engineer,"PyTorch, Azure, AWS, HTML, Spring",1,Implement automated testing and deployment pipelines.
+1089,Software Engineer,"Swift, React, Docker, Vue, MySQL, Azure",3,Participate in code reviews and improve system efficiency.
+1090,Security Analyst,"Web3, AWS, GCP",1,Responsible for developing scalable applications.
+1091,Data Scientist,"C#, Spark, Android SDK, PyTorch, CI/CD",4,Work with cross-functional teams to build high-quality software.
+1092,Full Stack Developer,"Spark, MySQL, Go, Vue, Spring, Azure",5,Develop and optimize machine learning models.
+1093,DevOps Engineer,"NLP, Deep Learning, Angular, Docker, Java",4,Participate in code reviews and improve system efficiency.
+1094,Cloud Architect,"Angular, Cybersecurity, Python, Airflow",3,Work with cross-functional teams to build high-quality software.
+1095,iOS Developer,"React, Blockchain, Django",0,Participate in code reviews and improve system efficiency.
+1096,DevOps Engineer,"MongoDB, Django, Airflow, Kubernetes, CI/CD",5,Design and maintain cloud infrastructure.
+1097,Blockchain Developer,"Go, Blockchain, iOS SDK",2,Participate in code reviews and improve system efficiency.
+1098,Data Engineer,"Figma, HTML, Automation Testing, Swift",1,Design and maintain cloud infrastructure.
+1099,Product Manager,"Swift, CI/CD, UI/UX, Kubernetes, Selenium, Angular",1,Participate in code reviews and improve system efficiency.
+1100,ML Engineer,"JavaScript, Android SDK, C#, Spring, UI/UX",1,Work with cross-functional teams to build high-quality software.
+1101,QA Engineer,"Android SDK, Airflow, Azure",1,Develop and optimize machine learning models.
+1102,Backend Developer,"PyTorch, Angular, Kotlin",4,Implement automated testing and deployment pipelines.
+1103,AI Engineer,"Java, FastAPI, SQL, PostgreSQL, NLP, Airflow",0,Develop and optimize machine learning models.
+1104,ML Engineer,"MongoDB, Docker, PostgreSQL, FastAPI, Kafka, C#",3,Responsible for developing scalable applications.
+1105,Backend Developer,"Hadoop, Kotlin, Agile, Automation Testing, iOS SDK, Azure",5,Participate in code reviews and improve system efficiency.
+1106,DevOps Engineer,"TensorFlow, React, Selenium, Automation Testing, CI/CD",5,Responsible for developing scalable applications.
+1107,ML Engineer,"NLP, C++, MongoDB, Kotlin, AWS, Figma",5,Develop and optimize machine learning models.
+1108,Security Analyst,"Hadoop, PostgreSQL, Python, Automation Testing",6,Design and maintain cloud infrastructure.
+1109,iOS Developer,"Figma, Web3, AWS, Angular",1,Work with cross-functional teams to build high-quality software.
+1110,Blockchain Developer,"CI/CD, MySQL, NLP, C#, Go",1,Design and maintain cloud infrastructure.
+1111,Product Manager,"FastAPI, Cybersecurity, Spark, Swift, Node.js",2,Implement automated testing and deployment pipelines.
+1112,Android Developer,"iOS SDK, Go, Sketch",6,Design and maintain cloud infrastructure.
+1113,Data Engineer,"Web3, CI/CD, Node.js, UI/UX",3,Participate in code reviews and improve system efficiency.
+1114,ML Engineer,"C++, Kubernetes, Android SDK, GCP, Swift, Azure",4,Responsible for developing scalable applications.
+1115,Security Analyst,"UI/UX, GCP, Sketch, Vue, CI/CD",6,Implement automated testing and deployment pipelines.
+1116,Software Engineer,"Web3, Django, HTML, Docker, Swift",6,Develop and optimize machine learning models.
+1117,Android Developer,"Solidity, CSS, Django",7,Work with cross-functional teams to build high-quality software.
+1118,Data Engineer,"Spring, Deep Learning, GCP, Angular",3,Work with cross-functional teams to build high-quality software.
+1119,QA Engineer,"Django, Blockchain, UI/UX, Web3",3,Responsible for developing scalable applications.
+1120,Software Engineer,"Spark, NLP, Angular, GCP",4,Develop and optimize machine learning models.
+1121,Software Engineer,"Cybersecurity, Machine Learning, MySQL, React",2,Implement automated testing and deployment pipelines.
+1122,Blockchain Developer,"Spark, JIRA, Java, Kotlin, Machine Learning",0,Responsible for developing scalable applications.
+1123,Product Manager,"FastAPI, CI/CD, Java",4,Participate in code reviews and improve system efficiency.
+1124,DevOps Engineer,"Go, JavaScript, GCP, Android SDK",7,Participate in code reviews and improve system efficiency.
+1125,Cloud Architect,"Machine Learning, Python, Blockchain, React",2,Design and maintain cloud infrastructure.
+1126,Cloud Architect,"Cybersecurity, Go, AWS",0,Participate in code reviews and improve system efficiency.
+1127,Product Manager,"MySQL, Cybersecurity, Vue, Machine Learning, FastAPI, React",3,Develop and optimize machine learning models.
+1128,Full Stack Developer,"Agile, Hadoop, Angular, Airflow, Django, TensorFlow",4,Participate in code reviews and improve system efficiency.
+1129,Data Scientist,"Azure, Selenium, Spring, Java",5,Participate in code reviews and improve system efficiency.
+1130,Data Scientist,"Automation Testing, iOS SDK, C++",6,Design and maintain cloud infrastructure.
+1131,UI/UX Designer,"UI/UX, FastAPI, CSS, C++",6,Design and maintain cloud infrastructure.
+1132,Security Analyst,"CI/CD, Kafka, CSS, PostgreSQL, Python, MySQL",2,Responsible for developing scalable applications.
+1133,Backend Developer,"PostgreSQL, Kubernetes, UI/UX, Agile, Azure, Docker",5,Design and maintain cloud infrastructure.
+1134,UI/UX Designer,"HTML, Agile, MongoDB, Docker, JIRA, Machine Learning",6,Responsible for developing scalable applications.
+1135,Cloud Architect,"JIRA, C#, PostgreSQL",0,Implement automated testing and deployment pipelines.
+1136,iOS Developer,"CSS, iOS SDK, Spring",0,Responsible for developing scalable applications.
+1137,QA Engineer,"Figma, NLP, React",1,Participate in code reviews and improve system efficiency.
+1138,ML Engineer,"FastAPI, Java, MySQL, MongoDB",6,Participate in code reviews and improve system efficiency.
+1139,Android Developer,"Kafka, Deep Learning, Spark",4,Responsible for developing scalable applications.
+1140,Product Manager,"Node.js, SQL, Docker, NLP",0,Responsible for developing scalable applications.
+1141,DevOps Engineer,"MySQL, C#, AWS, Hadoop",2,Develop and optimize machine learning models.
+1142,Data Engineer,"C++, Selenium, MySQL, Vue, PyTorch",2,Work with cross-functional teams to build high-quality software.
+1143,UI/UX Designer,"Kubernetes, CSS, MongoDB, Azure, PyTorch, Django",0,Participate in code reviews and improve system efficiency.
+1144,QA Engineer,"Deep Learning, Solidity, PyTorch",4,Design and maintain cloud infrastructure.
+1145,Backend Developer,"GCP, SQL, NLP",6,Participate in code reviews and improve system efficiency.
+1146,Software Engineer,"Flask, Django, UI/UX, Sketch, AWS",7,Participate in code reviews and improve system efficiency.
+1147,Data Engineer,"C#, CSS, Solidity, TensorFlow, Kafka, JIRA",0,Develop and optimize machine learning models.
+1148,Full Stack Developer,"Docker, Airflow, JIRA, Swift, Solidity, Figma",0,Implement automated testing and deployment pipelines.
+1149,Frontend Developer,"JIRA, Agile, Spring, Hadoop, React, Machine Learning",5,Responsible for developing scalable applications.
+1150,Frontend Developer,"Kotlin, CI/CD, Docker, Angular, Machine Learning, JIRA",7,Work with cross-functional teams to build high-quality software.
+1151,DevOps Engineer,"Go, SQL, MySQL, Solidity",5,Develop and optimize machine learning models.
+1152,DevOps Engineer,"Android SDK, Sketch, AWS, Flask, Hadoop, PyTorch",4,Work with cross-functional teams to build high-quality software.
+1153,DevOps Engineer,"Deep Learning, Django, Web3, JavaScript, Vue",0,Responsible for developing scalable applications.
+1154,Software Engineer,"Machine Learning, Figma, Cybersecurity, AWS, Django",0,Develop and optimize machine learning models.
+1155,Blockchain Developer,"UI/UX, Node.js, Swift, Machine Learning",2,Design and maintain cloud infrastructure.
+1156,Blockchain Developer,"Hadoop, Spring, C++, Python, AWS, Swift",2,Design and maintain cloud infrastructure.
+1157,ML Engineer,"Swift, Sketch, MongoDB, PyTorch, CI/CD, Figma",1,Responsible for developing scalable applications.
+1158,AI Engineer,"Deep Learning, Sketch, C++",5,Design and maintain cloud infrastructure.
+1159,Backend Developer,"Java, Kubernetes, iOS SDK, Sketch",2,Implement automated testing and deployment pipelines.
+1160,Cloud Architect,"Node.js, FastAPI, Kafka, Vue, Selenium, Figma",2,Design and maintain cloud infrastructure.
+1161,Product Manager,"Vue, HTML, Azure, GCP",7,Responsible for developing scalable applications.
+1162,Data Scientist,"Web3, Selenium, Django, CI/CD, CSS, Docker",2,Implement automated testing and deployment pipelines.
+1163,Data Scientist,"C++, MongoDB, Azure, Figma, Django",1,Design and maintain cloud infrastructure.
+1164,Blockchain Developer,"PyTorch, Azure, MongoDB",6,Implement automated testing and deployment pipelines.
+1165,Cloud Architect,"PostgreSQL, SQL, React, Swift, HTML",2,Develop and optimize machine learning models.
+1166,Software Engineer,"UI/UX, NLP, Flask, Airflow",4,Implement automated testing and deployment pipelines.
+1167,iOS Developer,"Spring, Selenium, Azure, Kubernetes, Kotlin, Docker",4,Work with cross-functional teams to build high-quality software.
+1168,Frontend Developer,"FastAPI, Spring, Cybersecurity, Agile, Docker, SQL",2,Participate in code reviews and improve system efficiency.
+1169,AI Engineer,"PyTorch, Node.js, Automation Testing, Deep Learning",7,Participate in code reviews and improve system efficiency.
+1170,Data Scientist,"Figma, Hadoop, React",1,Implement automated testing and deployment pipelines.
+1171,AI Engineer,"Node.js, Android SDK, PyTorch, Cybersecurity, JIRA, Airflow",6,Design and maintain cloud infrastructure.
+1172,DevOps Engineer,"Airflow, PyTorch, Cybersecurity",1,Work with cross-functional teams to build high-quality software.
+1173,UI/UX Designer,"MySQL, Swift, Android SDK, Spark, Node.js, PostgreSQL",6,Participate in code reviews and improve system efficiency.
+1174,QA Engineer,"GCP, Sketch, Flask, Cybersecurity, Solidity, Deep Learning",7,Responsible for developing scalable applications.
+1175,QA Engineer,"JIRA, GCP, Solidity",6,Implement automated testing and deployment pipelines.
+1176,Data Scientist,"iOS SDK, AWS, Docker, NLP, Hadoop, Agile",6,Implement automated testing and deployment pipelines.
+1177,Backend Developer,"JavaScript, Go, Automation Testing",6,Design and maintain cloud infrastructure.
+1178,Product Manager,"Hadoop, Kafka, Blockchain, Spring, Cybersecurity",4,Responsible for developing scalable applications.
+1179,Product Manager,"PyTorch, SQL, Sketch, Web3",5,Implement automated testing and deployment pipelines.
+1180,Data Scientist,"PyTorch, TensorFlow, Java, CI/CD, Docker, iOS SDK",7,Responsible for developing scalable applications.
+1181,UI/UX Designer,"Sketch, UI/UX, C#, Vue",4,Implement automated testing and deployment pipelines.
+1182,Frontend Developer,"Kubernetes, SQL, TensorFlow, CSS",6,Work with cross-functional teams to build high-quality software.
+1183,Software Engineer,"Kotlin, Spark, AWS, Flask",0,Develop and optimize machine learning models.
+1184,AI Engineer,"CSS, MongoDB, Solidity, Vue, Hadoop, React",3,Design and maintain cloud infrastructure.
+1185,ML Engineer,"Node.js, CI/CD, React, Agile, PyTorch, Automation Testing",3,Design and maintain cloud infrastructure.
+1186,Data Engineer,"Airflow, Selenium, Web3, Sketch, C#",0,Design and maintain cloud infrastructure.
+1187,Blockchain Developer,"CI/CD, Hadoop, Swift, Node.js",1,Work with cross-functional teams to build high-quality software.
+1188,Software Engineer,"Flask, Vue, Docker",4,Responsible for developing scalable applications.
+1189,AI Engineer,"MongoDB, UI/UX, Airflow, Go, Web3",5,Work with cross-functional teams to build high-quality software.
+1190,Software Engineer,"Kotlin, Kubernetes, Spark, Docker, JIRA, iOS SDK",5,Participate in code reviews and improve system efficiency.
+1191,Cloud Architect,"Azure, Android SDK, C#",3,Implement automated testing and deployment pipelines.
+1192,Product Manager,"Cybersecurity, Kubernetes, UI/UX, SQL",6,Responsible for developing scalable applications.
+1193,Android Developer,"C++, iOS SDK, Java",7,Develop and optimize machine learning models.
+1194,ML Engineer,"Web3, GCP, Python, Agile",0,Design and maintain cloud infrastructure.
+1195,Frontend Developer,"Angular, FastAPI, iOS SDK, Flask, Airflow, Swift",6,Participate in code reviews and improve system efficiency.
+1196,Android Developer,"Docker, Cybersecurity, Selenium, Django",7,Work with cross-functional teams to build high-quality software.
+1197,Security Analyst,"Django, PostgreSQL, Deep Learning",3,Work with cross-functional teams to build high-quality software.
+1198,UI/UX Designer,"Spark, Node.js, UI/UX",4,Implement automated testing and deployment pipelines.
+1199,Full Stack Developer,"Azure, Spring, Spark",7,Design and maintain cloud infrastructure.
+1200,Data Engineer,"Angular, Vue, Azure, MongoDB, TensorFlow",5,Responsible for developing scalable applications.
